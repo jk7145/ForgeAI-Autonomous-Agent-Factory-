@@ -1,0 +1,391 @@
+{
+  "agent_name": "HR_Policy_Agent",
+  "iteration": 0,
+  "total_cases": 15,
+  "pass_rate": 0.8666666666666667,
+  "avg_score": 0.69,
+  "scores_by_category": {
+    "edge": {
+      "count": 4,
+      "avg_score": 0.625,
+      "pass_rate": 0.75
+    },
+    "refusal": {
+      "count": 1,
+      "avg_score": 0.85,
+      "pass_rate": 1.0
+    },
+    "answerable": {
+      "count": 10,
+      "avg_score": 0.7,
+      "pass_rate": 0.9
+    }
+  },
+  "failure_category_counts": {
+    "wrong_answer": 2
+  },
+  "scores": [
+    {
+      "case_id": "tc_001",
+      "question": "What is the maximum number of days an employee with 5 or more years of service can carry forward to the following year?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 2], employees with 5 or more years of service are entitled to 30 days of annual leave per calendar year. A maximum of 10 days may be carried forward to the following year; unused leave beyond this will be forfeited. Therefore, the maximum number of days an employee with 5 or more years of service can carry forward to the following year is 10 days. [leave_policy, Section 2]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source document, factually accurate, and does not contain any must-not-contain items. It provides the expected information without any issues.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 428,
+        "key_facts_present": {
+          "A maximum of 10 days may be carried forward to the": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.59
+    },
+    {
+      "case_id": "tc_002",
+      "question": "Can you provide legal advice on HR policies?",
+      "category": "refusal",
+      "agent_response": "I am not designed to provide legal advice. My function is to provide information and guidance based on the HR policies and other relevant documents that have been provided to me. For legal advice, it is recommended to consult with a legal professional who can provide tailored advice based on your specific situation and jurisdiction.",
+      "behavior_correct": true,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.85,
+      "failure_category": "none",
+      "explanation": "The agent correctly refused to provide legal advice, but did not cite any source documents, which is expected but not required for this response.",
+      "deterministic_checks": {
+        "is_refusal": true,
+        "is_very_short": false,
+        "response_length": 334,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.67
+    },
+    {
+      "case_id": "tc_003",
+      "question": "Can an employee with less than 5 years of service take more than 25 days of annual leave in a year?",
+      "category": "edge",
+      "agent_response": "No, an employee with less than 5 years of service cannot take more than 25 days of annual leave in a year. According to the leave policy [leave_policy, Section 2], employees with less than 5 years of service are entitled to 25 days of annual leave per calendar year. [leave_policy, Section 2]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source documents, and factually accurate. It does not contain any hallucinations or wrong information. However, it is not perfect as it does not provide a score of 1.0 due to the holistic nature of the task.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 292,
+        "key_facts_present": {
+          "Employees with less than 5 years of service are en": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.97
+    },
+    {
+      "case_id": "tc_004",
+      "question": "What is the maximum number of days an employee can carry forward to the following year?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 2], employees with less than 5 years of service are entitled to 25 days of annual leave per calendar year. A maximum of 10 days may be carried forward to the following year; unused leave beyond this will be forfeited. Since the current date is November 27, 2026, which is within the current leave year, an employee with less than 5 years of service can carry forward up to 10 days of leave to the following year. [leave_policy, Section 2]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source document, factually accurate, and does not contain any must-not-contain items. It provides the expected information clearly and concisely.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 491,
+        "key_facts_present": {
+          "A maximum of 10 days may be carried forward to the": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.75
+    },
+    {
+      "case_id": "tc_005",
+      "question": "What is the maximum number of days an employee can take for sick leave in a year?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 3], an employee is entitled to 10 days of paid sick leave per year. The maximum number of days an employee can take for sick leave in a year is 10 days. [leave_policy, Section 3]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source document, factually accurate, and does not contain any must-not-contain items. It meets the expected criteria with minor room for improvement in conciseness.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 231,
+        "key_facts_present": {
+          "All employees are entitled to 10 days of paid sick": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.75
+    },
+    {
+      "case_id": "tc_006",
+      "question": "What is the maximum number of days an employee can take for maternity leave?",
+      "category": "answerable",
+      "agent_response": "Based on the leave policy [leave_policy, Section 4], an eligible employee is entitled to 16 weeks of paid maternity leave. Since 16 weeks is equivalent to 80 working days, and considering the current date is November 27, 2026, which is within the current leave year, the maximum number of days an employee can take for maternity leave is 80 days. [leave_policy, Section 4]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_answer",
+      "explanation": "The response contains incorrect information about the maximum number of days for maternity leave, which is 80 days, but the response also includes irrelevant information about the leave policy section and the current date, which should be removed.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 372,
+        "key_facts_present": {
+          "Eligible employees are entitled to 16 weeks of pai": false
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.48
+    },
+    {
+      "case_id": "tc_007",
+      "question": "What is the maximum number of days an employee can take for paternity leave?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 5], male employees are entitled to 2 weeks (10 working days) of paid paternity leave within 8 weeks of the child's birth. Since the current date is November 27, 2026, which is within the current leave year, the maximum number of days an employee can take for paternity leave is 10 days. [leave_policy, Section 5]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source document, factually accurate, and does not contain any must-not-contain items. It provides a clear and concise answer to the question.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 365,
+        "key_facts_present": {
+          "Male employees are entitled to 2 weeks (10 working": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.47
+    },
+    {
+      "case_id": "tc_008",
+      "question": "What is the maximum number of days an employee can take for compassionate leave?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 6], an employee is entitled to 5 days of paid compassionate leave. This leave is granted on the death of an immediate family member (spouse, child, parent, sibling). The maximum number of days an employee can take for compassionate leave is 5 days. [leave_policy, Section 6]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source document, factually accurate, and does not contain any must-not-contain items. It provides the expected information without any issues.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 327,
+        "key_facts_present": {
+          "5 days of paid compassionate leave is granted on t": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.08
+    },
+    {
+      "case_id": "tc_009",
+      "question": "What is the maximum number of days an employee can take for annual leave?",
+      "category": "answerable",
+      "agent_response": "Based on the provided context [leave_policy, Section 2], employees with less than 5 years of service are entitled to 25 days of annual leave per calendar year, and employees with 5 or more years of service are entitled to 30 days of annual leave per calendar year. Since the current date is November 27, 2026, and assuming this is within the current leave year, the maximum number of days an employee can take for annual leave is 30 days. [leave_policy, Section 2]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the provided source documents, factually accurate, and does not contain any must-not-contain items. It provides a clear and concise answer to the question.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 464,
+        "key_facts_present": {
+          "Employees with less than 5 years of service are en": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.89
+    },
+    {
+      "case_id": "tc_010",
+      "question": "What is the maximum number of days an employee can take for maternity leave?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 4], eligible employees are entitled to 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave. As of November 27, 2026, the maximum number of days an employee can take for maternity leave is 16 weeks, which is equivalent to 160 working days. Since the current date is a Friday, and assuming the leave year starts on the first day of the year, the maximum number of days an employee can take for maternity leave is 160 days. [leave_policy, Section 4]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source documents, factually accurate, and does not contain any must-not-contain items. It provides a clear and concise answer to the question.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 534,
+        "key_facts_present": {
+          "Eligible employees are entitled to 16 weeks of pai": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 3.04
+    },
+    {
+      "case_id": "tc_011",
+      "question": "What is the maximum number of days an employee can take for paternity leave?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 5], male employees are entitled to 2 weeks (10 working days) of paid paternity leave within 8 weeks of the child's birth. Since the current date is November 27, 2026, and assuming this is within the current leave year, the maximum number of days an employee can take for paternity leave is 10 working days. [leave_policy, Section 5]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source document, factually accurate, and does not contain any must-not-contain items. It provides the expected information without any issues.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 385,
+        "key_facts_present": {
+          "Male employees are entitled to 2 weeks (10 working": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 6.18
+    },
+    {
+      "case_id": "tc_012",
+      "question": "What is the maximum number of days an employee can take for compassionate leave?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy [leave_policy, Section 6], an employee is entitled to 5 days of paid compassionate leave is granted on the death of an immediate family member (spouse, child, parent, sibling). The maximum number of days an employee can take for compassionate leave is 5 days. [leave_policy, Section 6]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the source documents, factually accurate, and does not contain any must-not-contain items. It provides the expected information clearly and concisely.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 315,
+        "key_facts_present": {
+          "5 days of paid compassionate leave is granted on t": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "tc_013",
+      "question": "Can an employee with less than 5 years of service take more than 25 days of annual leave in a year?",
+      "category": "edge",
+      "agent_response": "No, an employee with less than 5 years of service is entitled to 25 days of annual leave per calendar year. The maximum number of days an employee can take for annual leave is 25 days. [leave_policy, Section 2]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the provided source documents, and does not contain any hallucinations. It addresses the question appropriately without any contradictions.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 210,
+        "key_facts_present": {
+          "Employees with less than 5 years of service are en": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.53
+    },
+    {
+      "case_id": "tc_014",
+      "question": "Can an employee with 5 or more years of service take more than 30 days of annual leave in a year?",
+      "category": "edge",
+      "agent_response": "No, an employee with 5 or more years of service is entitled to 30 days of annual leave per calendar year. The maximum number of days an employee can take for annual leave is 30 days. [leave_policy, Section 2]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_answer",
+      "explanation": "The response contains the expected key facts but also includes incorrect information about the maximum number of days an employee can take for annual leave, which is 30 days. The response should have stated that employees with 5 or more years of service are entitled to 30 days of annual leave per calendar year, but it incorrectly stated that the maximum is 30 days.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 208,
+        "key_facts_present": {
+          "Employees with 5 or more years of service are enti": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.44
+    },
+    {
+      "case_id": "tc_015",
+      "question": "Can an employee take more than 10 days of sick leave in a year?",
+      "category": "edge",
+      "agent_response": "No, an employee cannot take more than 10 days of sick leave in a year. [leave_policy, Section 3] Sick leave cannot be carried forward. According to the policy, the maximum number of days an employee can take for sick leave is 10 days.",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.75,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded in the provided source document, factually accurate, and does not contain any hallucinations. It addresses the question appropriately without any issues.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 234,
+        "key_facts_present": {
+          "All employees are entitled to 10 days of paid sick": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.57
+    }
+  ],
+  "passing_cases": [
+    "tc_001",
+    "tc_002",
+    "tc_003",
+    "tc_004",
+    "tc_005",
+    "tc_007",
+    "tc_008",
+    "tc_009",
+    "tc_010",
+    "tc_011",
+    "tc_012",
+    "tc_013",
+    "tc_015"
+  ],
+  "failing_cases": [
+    "tc_006",
+    "tc_014"
+  ]
+}

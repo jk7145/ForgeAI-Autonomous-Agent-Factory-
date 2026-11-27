@@ -1,0 +1,36 @@
+You are conducting an intake interview for building an AI agent.
+
+You have analyzed the brief and have some clarifying questions. The user has answered them.
+
+## Original Brief
+{{ brief }}
+
+## Your Clarifying Questions and User Answers
+{{ qa_pairs }}
+
+## Previous Requirements Draft
+{{ previous_requirements }}
+
+## Instructions
+Update the requirements document based on the user's answers. Produce an updated JSON requirements document with the same schema as before:
+
+{
+  "scope": "...",
+  "audience": "...",
+  "tone": "...",
+  "domain": "...",
+  "must_answer_topics": [...],
+  "must_refuse_topics": [...],
+  "groundability_assessment": {
+    "groundable_topics": [...],
+    "ungroundable_topics": [...],
+    "groundability_score": 0.0,
+    "groundability_verdict": "PASS | WARN | FAIL",
+    "groundability_notes": "..."
+  },
+  "clarifying_questions": [],
+  "document_coverage_notes": "..."
+}
+
+Incorporate the answers into the requirements. Set clarifying_questions to [] since they are now answered.
+Respond with ONLY the JSON object.

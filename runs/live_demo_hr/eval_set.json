@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "generated_for": "HRPolicyAssistant",
+    "total_cases": 0,
+    "documents_used": [
+      "benefits_guide",
+      "code_of_conduct",
+      "leave_policy"
+    ],
+    "generation_prompt": "eval_generator.txt"
+  },
+  "cases": []
+}

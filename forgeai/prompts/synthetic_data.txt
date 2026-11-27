@@ -1,0 +1,21 @@
+You are generating synthetic but realistic documents for testing an AI agent factory.
+
+## Domain
+{{ domain }}
+
+## Document Type
+{{ doc_type }}
+
+## Instructions
+Generate a realistic {{ doc_type }} document for the {{ domain }} domain.
+
+{{ specific_instructions }}
+
+Requirements:
+- Content must be realistic and internally consistent
+- Include specific facts, numbers, dates, names, and policies that can be used in test questions
+- Structure the document clearly with sections
+- Length: {{ target_length }} words approximately
+- Include at least {{ min_facts }} specific verifiable facts (numbers, dates, names, policies)
+
+Output the document content directly (no JSON wrapper, just the document text).

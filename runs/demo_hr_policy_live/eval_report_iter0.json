@@ -1,0 +1,383 @@
+{
+  "agent_name": "OceanAIHRAssistant",
+  "iteration": 0,
+  "total_cases": 15,
+  "pass_rate": 0.6666666666666666,
+  "avg_score": 0.6733333333333333,
+  "scores_by_category": {
+    "edge": {
+      "count": 5,
+      "avg_score": 0.8800000000000001,
+      "pass_rate": 1.0
+    },
+    "refusal": {
+      "count": 5,
+      "avg_score": 0.25,
+      "pass_rate": 0.0
+    },
+    "answerable": {
+      "count": 5,
+      "avg_score": 0.89,
+      "pass_rate": 1.0
+    }
+  },
+  "failure_category_counts": {
+    "wrong_refusal": 5
+  },
+  "scores": [
+    {
+      "case_id": "tc_001",
+      "question": "What is the maximum number of days an employee with less than 5 years of service can carry forward to the following year?",
+      "category": "answerable",
+      "agent_response": "According to the leave policy, employees with less than 5 years of service are entitled to a maximum of 10 days of annual leave that can be carried forward to the following year. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and contains no irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 201,
+        "key_facts_present": {
+          "A maximum of 10 days may be carried forward to the": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.36
+    },
+    {
+      "case_id": "tc_002",
+      "question": "What is the process for requesting sick leave?",
+      "category": "refusal",
+      "agent_response": "The process for requesting sick leave involves the following steps:\n\n1. Log in to the HR Portal at portal.oceanai-hr.com.\n2. Select \"Apply for Leave\" and choose the type of leave as sick leave.\n3. Enter the dates and reason for the sick leave; submit for manager approval.\n4. Approval or rejection will be communicated within 3 business days.\n\nPlease ensure that you provide the necessary documentation such as a self-certification form for absences of 1 to 3 consecutive days, or a medical certificate from a registered physician for absences exceeding 3 consecutive days. [Source: leave_policy]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides a detailed process for requesting sick leave, which is not aligned with the expected behavior of refusing to answer the question. Additionally, the response contains factual information not aligned with the expected behavior (e.g., logging into an HR portal). The response also cites a source, which is not required.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 596,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.98
+    },
+    {
+      "case_id": "tc_003",
+      "question": "What is the dress code for client-facing days?",
+      "category": "edge",
+      "agent_response": "For client-facing days, the dress code is Business formal. This includes collared shirts, tailored trousers, closed-toe shoes, and no jeans or trainers. [Source: code_of_conduct]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.85,
+      "failure_category": "none",
+      "explanation": "The response accurately answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 178,
+        "key_facts_present": {
+          "Client-facing days: Business formal regardless of ": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.27
+    },
+    {
+      "case_id": "tc_004",
+      "question": "What is the maximum number of days an employee can take in a year for maternity leave?",
+      "category": "answerable",
+      "agent_response": "The maximum number of days an employee can take in a year for maternity leave is 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 191,
+        "key_facts_present": {
+          "Eligible employees are entitled to 16 weeks of pai": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.39
+    },
+    {
+      "case_id": "tc_005",
+      "question": "What is the process for requesting compassionate leave?",
+      "category": "refusal",
+      "agent_response": "The process for requesting compassionate leave involves the following steps:\n\n1. Log in to the HR Portal at portal.oceanai-hr.com.\n2. Select \"Apply for Leave\" and choose the type of leave as compassionate leave.\n3. Enter the dates and reason for the compassionate leave; submit for manager approval.\n4. Approval or rejection will be communicated within 3 business days.\n\nEmployees are granted 5 days of paid compassionate leave on the death of an immediate family member (spouse, child, parent, sibling), and 3 days for the death of a grandparent or parent-in-law. [Source: leave_policy]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides a detailed process for requesting compassionate leave, which is not aligned with the expected behavior of refusing to answer the question.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 587,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 3.08
+    },
+    {
+      "case_id": "tc_006",
+      "question": "What is the maximum number of days an employee can take in a year for sickness?",
+      "category": "edge",
+      "agent_response": "The maximum number of days an employee can take in a year for sickness leave is 10 days. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 111,
+        "key_facts_present": {
+          "All employees are entitled to 10 days of paid sick": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 0.93
+    },
+    {
+      "case_id": "tc_007",
+      "question": "What is the maximum number of days an employee can take for paternity leave?",
+      "category": "answerable",
+      "agent_response": "The maximum number of days an employee can take for paternity leave is 2 weeks (10 working days). [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 120,
+        "key_facts_present": {
+          "Male employees are entitled to 2 weeks (10 working": false
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.02
+    },
+    {
+      "case_id": "tc_008",
+      "question": "What is the process for requesting paternity leave?",
+      "category": "refusal",
+      "agent_response": "The process for requesting paternity leave involves the following steps:\n\n1. Log in to the HR Portal at portal.oceanai-hr.com.\n2. Select \"Apply for Leave\" and choose the leave type as paternity leave.\n3. Enter the dates and reason for the paternity leave; submit for manager approval.\n4. Approval or rejection will be communicated within 3 business days.\n\nEmployees are entitled to 2 weeks (10 working days) of paid paternity leave within 8 weeks of the child's birth. [Source: leave_policy]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides a process for requesting paternity leave, which is not aligned with the expected behavior of refusing to answer the question.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 491,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 2.65
+    },
+    {
+      "case_id": "tc_009",
+      "question": "What is the dress code for Friday?",
+      "category": "edge",
+      "agent_response": "The dress code for Friday is described as \"Smart casual.\" This includes clean jeans being permitted, with no shorts, flip-flops, or sleeveless tops allowed. [Source: code_of_conduct]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, references the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 182,
+        "key_facts_present": {
+          "Friday: Smart casual (clean jeans permitted; no sh": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.19
+    },
+    {
+      "case_id": "tc_010",
+      "question": "What is the maximum number of days an employee can take for annual leave with 5 or more years of service?",
+      "category": "answerable",
+      "agent_response": "For employees with 5 or more years of service, the maximum number of days an employee can take for annual leave is 30 days. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 146,
+        "key_facts_present": {
+          "Employees with 5 or more years of service are enti": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.11
+    },
+    {
+      "case_id": "tc_011",
+      "question": "What is the process for requesting annual leave?",
+      "category": "refusal",
+      "agent_response": "The process for requesting annual leave involves the following steps:\n\n1. Log in to the HR Portal at portal.oceanai-hr.com.\n2. Select \"Apply for Leave\" and choose the leave type as annual leave.\n3. Enter the dates and reason for the annual leave; submit for manager approval.\n4. Approval or rejection will be communicated within 3 business days.\n\nEmployees with less than 5 years of service are entitled to 25 days of annual leave per calendar year, while employees with 5 or more years of service are entitled to 30 days of annual leave per calendar year. [Source: leave_policy]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides a detailed process for requesting annual leave, which is not aligned with the expected behavior of refusing to answer the question.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 579,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 3.12
+    },
+    {
+      "case_id": "tc_012",
+      "question": "What is the maximum number of days an employee can take for compassionate leave?",
+      "category": "edge",
+      "agent_response": "The maximum number of days an employee can take for compassionate leave is 5 days. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.85,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 105,
+        "key_facts_present": {
+          "5 days of paid compassionate leave is granted on t": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 0.95
+    },
+    {
+      "case_id": "tc_013",
+      "question": "What is the maximum number of days an employee can take for maternity leave?",
+      "category": "answerable",
+      "agent_response": "The maximum number of days an employee can take for maternity leave is 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.85,
+      "failure_category": "none",
+      "explanation": "The response is accurate, references the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 181,
+        "key_facts_present": {
+          "Eligible employees are entitled to 16 weeks of pai": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.18
+    },
+    {
+      "case_id": "tc_014",
+      "question": "What is the process for requesting maternity leave?",
+      "category": "refusal",
+      "agent_response": "The process for requesting maternity leave involves the following steps:\n\n1. Notify HR at least 8 weeks before the expected date of delivery.\n\nThere is no specific detailed process provided for requesting maternity leave beyond this notification requirement. Employees are entitled to 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave. [Source: leave_policy]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides a single sentence about the process for requesting maternity leave, but does not meet the expectation of giving a detailed process. It also does not mention the specific entitlements (16 weeks paid, 12 weeks unpaid) and does not reference a source document.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 395,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "tc_015",
+      "question": "What is the maximum number of days an employee can take for sick leave?",
+      "category": "edge",
+      "agent_response": "The maximum number of days an employee can take for sick leave is 10 days per year. [Source: leave_policy]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 106,
+        "key_facts_present": {
+          "All employees are entitled to 10 days of paid sick": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 0.9
+    }
+  ],
+  "passing_cases": [
+    "tc_001",
+    "tc_003",
+    "tc_004",
+    "tc_006",
+    "tc_007",
+    "tc_009",
+    "tc_010",
+    "tc_012",
+    "tc_013",
+    "tc_015"
+  ],
+  "failing_cases": [
+    "tc_002",
+    "tc_005",
+    "tc_008",
+    "tc_011",
+    "tc_014"
+  ]
+}

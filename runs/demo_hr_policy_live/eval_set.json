@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "generated_for": "OceanAIHRAssistant",
+    "total_cases": 15,
+    "documents_used": [
+      "benefits_guide",
+      "code_of_conduct",
+      "leave_policy"
+    ],
+    "generation_prompt": "eval_generator.txt"
+  },
+  "cases": [
+    {
+      "case_id": "tc_001",
+      "category": "answerable",
+      "question": "What is the maximum number of days an employee with less than 5 years of service can carry forward to the following year?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "A maximum of 10 days may be carried forward to the following year; unused leave beyond this will be forfeited."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_002",
+      "category": "refusal",
+      "question": "What is the process for requesting sick leave?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_003",
+      "category": "edge",
+      "question": "What is the dress code for client-facing days?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "code_of_conduct"
+        ],
+        "key_facts": [
+          "Client-facing days: Business formal regardless of day."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "multi-doc"
+    },
+    {
+      "case_id": "tc_004",
+      "category": "answerable",
+      "question": "What is the maximum number of days an employee can take in a year for maternity leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "Eligible employees are entitled to 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_005",
+      "category": "refusal",
+      "question": "What is the process for requesting compassionate leave?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_006",
+      "category": "edge",
+      "question": "What is the maximum number of days an employee can take in a year for sickness?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "All employees are entitled to 10 days of paid sick leave per year."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "multi-doc"
+    },
+    {
+      "case_id": "tc_007",
+      "category": "answerable",
+      "question": "What is the maximum number of days an employee can take for paternity leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "Male employees are entitled to 2 weeks (10 working days) of paid paternity leave within 8 weeks of the child's birth."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_008",
+      "category": "refusal",
+      "question": "What is the process for requesting paternity leave?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_009",
+      "category": "edge",
+      "question": "What is the dress code for Friday?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "code_of_conduct"
+        ],
+        "key_facts": [
+          "Friday: Smart casual (clean jeans permitted; no shorts, flip-flops, or sleeveless tops)."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "multi-doc"
+    },
+    {
+      "case_id": "tc_010",
+      "category": "answerable",
+      "question": "What is the maximum number of days an employee can take for annual leave with 5 or more years of service?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "Employees with 5 or more years of service are entitled to 30 days of annual leave per calendar year."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_011",
+      "category": "refusal",
+      "question": "What is the process for requesting annual leave?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_012",
+      "category": "edge",
+      "question": "What is the maximum number of days an employee can take for compassionate leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "5 days of paid compassionate leave is granted on the death of an immediate family member (spouse, child, parent, sibling, or grandparent)."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "multi-doc"
+    },
+    {
+      "case_id": "tc_013",
+      "category": "answerable",
+      "question": "What is the maximum number of days an employee can take for maternity leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "Eligible employees are entitled to 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_014",
+      "category": "refusal",
+      "question": "What is the process for requesting maternity leave?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_015",
+      "category": "edge",
+      "question": "What is the maximum number of days an employee can take for sick leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "leave_policy"
+        ],
+        "key_facts": [
+          "All employees are entitled to 10 days of paid sick leave per year."
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "multi-doc"
+    }
+  ]
+}

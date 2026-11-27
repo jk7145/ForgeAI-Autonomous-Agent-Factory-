@@ -1,0 +1,32 @@
+{
+  "iteration": 1,
+  "score_before": 0.63,
+  "score_after": 0.0,
+  "pass_rate_before": 0.6,
+  "pass_rate_after": 0.0,
+  "changes_made": [
+    {
+      "field": "system_prompt",
+      "change_type": "append",
+      "rationale": "Added grounding/behavior guidance based on failure analysis",
+      "addresses_cases": [
+        "tc_002",
+        "tc_005",
+        "tc_008",
+        "tc_011",
+        "tc_013"
+      ]
+    },
+    {
+      "field": "retrieval_config.top_k",
+      "change_type": "adjust",
+      "rationale": "Adjusted from 5 to 7 to improve retrieval",
+      "addresses_cases": []
+    }
+  ],
+  "failure_summary": {
+    "wrong_refusal": 5,
+    "retrieval_miss": 1
+  },
+  "improvement": 0.0
+}

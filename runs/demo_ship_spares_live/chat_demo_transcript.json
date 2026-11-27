@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the price of a Fuel Injector Nozzle Type-A?",
+    "answer": "The price of a Fuel Injector Nozzle Type-A is $245.00. [Source: parts_catalogue.csv]"
+  },
+  {
+    "question": "How many piston ring sets do you have in stock?",
+    "answer": "The stock quantity of the Piston Ring Set (3-ring) is 8 units. [Source: parts_catalogue.csv]"
+  },
+  {
+    "question": "What is the warranty on OEM parts?",
+    "answer": "OEM parts carry a 24-month warranty. [Source: parts_catalogue.csv]"
+  },
+  {
+    "question": "What is the minimum order value?",
+    "answer": "The minimum order value is USD 500 per order. [Source: supplier_catalogue]"
+  },
+  {
+    "question": "What is the weather forecast for Singapore?",
+    "answer": "I do not have the capability to provide real-time weather forecasts. Please check a reliable weather forecasting website or app for the most up-to-date information. [Source: Not applicable]"
+  }
+]

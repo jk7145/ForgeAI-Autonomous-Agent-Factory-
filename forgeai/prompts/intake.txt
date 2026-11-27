@@ -1,0 +1,35 @@
+You are an AI systems analyst. Analyze the brief and documents to produce a requirements specification.
+
+## Brief
+{{ brief }}
+
+## Documents Available
+{{ document_summary }}
+
+Produce a requirements document as a JSON object. Output ONLY the JSON, no other text.
+
+{
+  "scope": "One paragraph: what the agent will and will not do",
+  "audience": "Who uses this agent and their technical level",
+  "tone": "professional | technical | friendly | formal",
+  "domain": "Primary topic domain in 3-5 words",
+  "must_answer_topics": ["Topic 1", "Topic 2", "Topic 3"],
+  "must_refuse_topics": ["Refuse topic 1", "Refuse topic 2"],
+  "groundability_assessment": {
+    "groundable_topics": ["What the documents CAN support"],
+    "ungroundable_topics": ["What the brief asks for that documents CANNOT support"],
+    "groundability_score": 0.9,
+    "groundability_verdict": "PASS",
+    "groundability_notes": "Brief explanation of coverage"
+  },
+  "clarifying_questions": ["Question 1 if needed", "Question 2 if needed"],
+  "document_coverage_notes": "What the documents cover well and any gaps"
+}
+
+Rules:
+- groundability_score: 0.0-1.0 (1.0 = fully covered by documents)
+- groundability_verdict: PASS if score >= 0.7, WARN if 0.4-0.69, FAIL if below 0.4
+- must_answer_topics: list 4-8 specific topics the agent must handle
+- must_refuse_topics: list topics explicitly outside scope
+- clarifying_questions: max 5, only if truly needed; use [] if brief is clear
+- Output ONLY the JSON object

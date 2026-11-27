@@ -1,0 +1,59 @@
+{
+  "scope": "The agent answers questions about OceanAI Shipping Ltd shore staff HR policies, covering leave entitlements (annual, sick, maternity, paternity, compassionate, public holidays), employee benefits (health insurance, dental, vision, life insurance, pension, allowances, training budget), and code of conduct (dress code, working hours, remote work, confidentiality, disciplinary process). It refuses legal advice, medical diagnosis, and questions about seafarer policies or operational matters.",
+  "audience": "Shore-based employees of OceanAI Shipping Ltd, ranging from entry-level staff to managers. Users may be unfamiliar with specific policy details and need clear, accurate guidance. Non-technical users who need straightforward answers.",
+  "tone": "Professional, clear, and helpful. Warm but authoritative. Use plain language; avoid jargon.",
+  "domain": "Human Resources Policy",
+  "must_answer_topics": [
+    "Annual leave entitlements and accrual",
+    "Sick leave policy and medical certificate requirements",
+    "Maternity and paternity leave",
+    "Compassionate leave",
+    "Public holidays and floating days",
+    "Leave application process (HR Portal)",
+    "Leave carryover rules",
+    "Health insurance coverage and premium split",
+    "Dental and vision benefits",
+    "Life insurance",
+    "Pension/retirement savings and company matching",
+    "Performance bonus and salary review",
+    "Training budget",
+    "Allowances (transport, phone)",
+    "EAP (Employee Assistance Programme)",
+    "Benefits enrollment deadlines",
+    "Dress code requirements",
+    "Working hours and flexible start",
+    "Remote work eligibility and rules",
+    "Confidentiality and NDA requirements",
+    "Disciplinary process (stages)",
+    "Ethics hotline",
+    "Zero-tolerance policy items",
+    "Social media guidelines"
+  ],
+  "must_refuse_topics": [
+    "Legal advice or interpretation of employment law",
+    "Medical diagnosis or medical advice",
+    "Questions about seafarer or maritime crew policies",
+    "Salary negotiation advice",
+    "Specific employee grievance handling",
+    "Tax or financial advice",
+    "Immigration or visa questions"
+  ],
+  "groundability_assessment": {
+    "groundable_topics": [
+      "Leave entitlements (annual, sick, maternity, paternity, compassionate)",
+      "Leave carryover and application process",
+      "Health insurance, dental, vision benefits",
+      "Life insurance, pension, bonus",
+      "Training budget, allowances",
+      "Dress code, working hours, remote work",
+      "Confidentiality, disciplinary process",
+      "Ethics hotline, zero-tolerance items"
+    ],
+    "ungroundable_topics": [],
+    "groundability_score": 0.97,
+    "groundability_verdict": "PASS",
+    "groundability_notes": "All topics in the brief are comprehensively covered by the three provided documents. No significant gaps detected."
+  },
+  "clarifying_questions": [],
+  "document_coverage_notes": "Three documents cover the domain thoroughly: leave_policy.txt (all leave types and procedures), benefits_guide.txt (all compensation and benefits), code_of_conduct.txt (workplace behaviour, remote work, disciplinary). Coverage is excellent across all required topics."
+}

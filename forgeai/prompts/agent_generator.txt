@@ -1,0 +1,52 @@
+You are an expert AI agent architect. Design a complete agent configuration from the requirements and documents below.
+
+## Requirements
+{{ requirements }}
+
+## Documents Available
+{{ document_summary }}
+
+## Document Content Samples
+{{ document_excerpts }}
+
+## Available Tools
+{{ tool_descriptions }}
+
+Return ONLY a JSON object with this exact structure:
+
+{
+  "agent_name": "descriptive name",
+  "agent_version": "1.0",
+  "system_prompt": "Complete system prompt (200-400 words). Include: role definition, what topics to answer, explicit refusal instructions for out-of-scope questions, citation requirement, tone.",
+  "retrieval_config": {
+    "chunk_size": 400,
+    "chunk_overlap": 80,
+    "top_k": 5,
+    "similarity_threshold": 0.0
+  },
+  "selected_tools": [],
+  "tool_selection_rationale": {},
+  "output_contract": {
+    "format": "markdown",
+    "max_response_length": "medium (100-300)",
+    "must_cite_sources": true,
+    "citation_format": "[Source: document_name]",
+    "refusal_format": "I can only answer questions about [domain]. For other topics please consult the appropriate resource.",
+    "language": "en"
+  },
+  "persona": {
+    "name": "Assistant name",
+    "role": "Role description",
+    "communication_style": "professional and clear"
+  }
+}
+
+CRITICAL TOOL SELECTION RULES — read carefully:
+- selected_tools must be an EMPTY ARRAY [] unless a tool is directly essential
+- HR / policy agents: selected_tools = [] — they need NO tools (no calculator, no csv_lookup, no weather, no date)
+- Procurement / catalogue agents: may need ["csv_lookup", "calculator"] if they look up prices
+- Weather agents only: may need ["weather_api"]
+- An HR agent with ANY tools is a factory defect — DO NOT add tools to HR agents
+- Only add a tool if the brief EXPLICITLY requires that capability
+
+Output ONLY the JSON object, no markdown fences, no explanation.

@@ -1,0 +1,31 @@
+[
+  {
+    "run_id": "demo_hr_policy_live",
+    "final_pass_rate": 0.6666666666666666,
+    "final_avg_score": 0.6666666666666666,
+    "total_cases": 15,
+    "iterations": 3,
+    "tokens_used": 83542,
+    "tools_selected": [],
+    "report_path": "runs\\demo_hr_policy_live\\quality_report.md",
+    "run_dir": "runs\\demo_hr_policy_live",
+    "elapsed_s": 332.2,
+    "status": "SUCCESS"
+  },
+  {
+    "run_id": "demo_ship_spares_live",
+    "final_pass_rate": 0.6,
+    "final_avg_score": 0.6333333333333333,
+    "total_cases": 15,
+    "iterations": 3,
+    "tokens_used": 85046,
+    "tools_selected": [
+      "csv_lookup",
+      "calculator"
+    ],
+    "report_path": "runs\\demo_ship_spares_live\\quality_report.md",
+    "run_dir": "runs\\demo_ship_spares_live",
+    "elapsed_s": 274.8,
+    "status": "SUCCESS"
+  }
+]

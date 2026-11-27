@@ -1,0 +1,76 @@
+{
+  "run_timestamp": "2026-11-27T09:14:22",
+  "iterations": [
+    {
+      "iteration": 0,
+      "total_cases": 25,
+      "pass_rate": 0.72,
+      "avg_score": 0.74,
+      "scores_by_category": {
+        "answerable": {"count": 15, "avg_score": 0.79, "pass_rate": 0.80},
+        "refusal": {"count": 5, "avg_score": 0.82, "pass_rate": 0.80},
+        "edge": {"count": 5, "avg_score": 0.56, "pass_rate": 0.40}
+      },
+      "failure_counts": {
+        "retrieval_miss": 3,
+        "hallucination": 1,
+        "wrong_refusal": 1,
+        "none": 2
+      },
+      "passing_cases": 18,
+      "failing_cases": 7,
+      "changes_applied": []
+    },
+    {
+      "iteration": 1,
+      "total_cases": 25,
+      "pass_rate": 0.80,
+      "avg_score": 0.81,
+      "scores_by_category": {
+        "answerable": {"count": 15, "avg_score": 0.84, "pass_rate": 0.87},
+        "refusal": {"count": 5, "avg_score": 0.88, "pass_rate": 1.00},
+        "edge": {"count": 5, "avg_score": 0.68, "pass_rate": 0.60}
+      },
+      "failure_counts": {
+        "retrieval_miss": 2,
+        "hallucination": 1,
+        "none": 2
+      },
+      "passing_cases": 20,
+      "failing_cases": 5,
+      "changes_applied": [
+        {"field": "retrieval_config.top_k", "type": "adjust", "rationale": "Increased from 3 to 5 to improve multi-document edge case retrieval"},
+        {"field": "retrieval_config.chunk_overlap", "type": "adjust", "rationale": "Increased from 80 to 100 to prevent fact fragmentation across chunk boundaries"},
+        {"field": "system_prompt", "type": "append", "rationale": "Added explicit instruction to check all retrieved chunks before answering multi-part questions"}
+      ]
+    },
+    {
+      "iteration": 2,
+      "total_cases": 25,
+      "pass_rate": 0.84,
+      "avg_score": 0.85,
+      "scores_by_category": {
+        "answerable": {"count": 15, "avg_score": 0.88, "pass_rate": 0.93},
+        "refusal": {"count": 5, "avg_score": 0.90, "pass_rate": 1.00},
+        "edge": {"count": 5, "avg_score": 0.74, "pass_rate": 0.60}
+      },
+      "failure_counts": {
+        "retrieval_miss": 1,
+        "hallucination": 1,
+        "none": 2
+      },
+      "passing_cases": 21,
+      "failing_cases": 4,
+      "changes_applied": [
+        {"field": "system_prompt", "type": "append", "rationale": "Added explicit grounding instruction: answer only from retrieved context, cite document and section for every factual claim"},
+        {"field": "retrieval_config.chunk_size", "type": "adjust", "rationale": "Reduced from 500 to 400 to improve retrieval precision for specific numeric facts"}
+      ]
+    }
+  ],
+  "improvement_trajectory": [
+    {"iteration": 1, "delta_pass_rate": 0.08},
+    {"iteration": 2, "delta_pass_rate": 0.04}
+  ],
+  "final_pass_rate": 0.84,
+  "final_avg_score": 0.85
+}

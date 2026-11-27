@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "generated_for": "Procurement_Agent_Pacific_Marine_Supplies",
+    "total_cases": 15,
+    "documents_used": [
+      "parts_catalogue",
+      "supplier_catalogue"
+    ],
+    "generation_prompt": "eval_generator.txt"
+  },
+  "cases": [
+    {
+      "case_id": "tc_001",
+      "category": "answerable",
+      "question": "What is the price of the Fuel Injector Nozzle Type-A?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "parts_catalogue"
+        ],
+        "key_facts": [
+          "unit_price_usd: 245.00"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_002",
+      "category": "refusal",
+      "question": "How can I get a refund for a defective part?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_003",
+      "category": "edge",
+      "question": "What is the delivery time for an order placed via email?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Standard delivery (Singapore): 7\u201310 business days"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_004",
+      "category": "answerable",
+      "question": "What is the category of the Turbocharger Bearing Kit?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "parts_catalogue"
+        ],
+        "key_facts": [
+          "category: Engine Parts"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_005",
+      "category": "refusal",
+      "question": "Who is the CEO of Pacific Marine Supplies Pte Ltd?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_006",
+      "category": "edge",
+      "question": "What is the warranty term for parts from Pacific Marine Supplies?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Warranty: All parts carry a 12-month warranty against manufacturing defects"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_007",
+      "category": "answerable",
+      "question": "What is the description of the Fuel Pump Plunger?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "parts_catalogue"
+        ],
+        "key_facts": [
+          "description: Fuel Pump Plunger"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_008",
+      "category": "refusal",
+      "question": "Can you provide a list of all the suppliers?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_009",
+      "category": "edge",
+      "question": "What is the minimum order value for Pacific Marine Supplies?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Minimum order value: USD 500 per order"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_010",
+      "category": "answerable",
+      "question": "What is the lead time for an order to arrive in Singapore?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Standard delivery (Singapore): 7\u201310 business days"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_011",
+      "category": "refusal",
+      "question": "What is the price of the Wartsila 12V46 piston ring set?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [
+          "parts_catalogue"
+        ],
+        "key_facts": [
+          "unit_price_usd: 890.00"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_012",
+      "category": "edge",
+      "question": "What is the delivery time for an order to arrive in Australia?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Standard delivery (International): 14\u201321 business days"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_013",
+      "category": "answerable",
+      "question": "What is the category of the immersion suit?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Safety Equipment: immersion suits"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_014",
+      "category": "refusal",
+      "question": "What is the warranty term for the ABB VTR Series turbocharger bearing kit?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "case_id": "tc_015",
+      "category": "edge",
+      "question": "What is the delivery time for an order to arrive in the United States?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": [
+          "supplier_catalogue"
+        ],
+        "key_facts": [
+          "Standard delivery (International): 14\u201321 business days"
+        ],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": ""
+    }
+  ]
+}

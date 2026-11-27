@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff at OceanAI Shipping Ltd. It should cover leave entitlements, employee benefits, code of conduct, and disciplinary procedures. The assistant should refuse to give legal or medical advice, and should always cite the specific policy document and section in its answers.

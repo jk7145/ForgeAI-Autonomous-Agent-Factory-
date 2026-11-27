@@ -1,0 +1,279 @@
+{
+  "config": {
+    "chunk_size": 400,
+    "chunk_overlap": 80,
+    "top_k": 5
+  },
+  "chunks": [
+    {
+      "chunk_id": "892d5da2976d",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "OceanAI Shipping Ltd \u2014 Employee Benefits Guide (Shore Staff)\nDocument Ref: HR-BEN-001 | Updated: January 2025\n\nWELCOME\nThis guide summarises the comprehensive benefits available to all permanent shore-based employees.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 0
+      }
+    },
+    {
+      "chunk_id": "1409cdc365a3",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "WELCOME This guide summarises the comprehensive benefits available to all permanent shore-based employees.\n\nHEALTH INSURANCE\nOceanAI covers 80% of the monthly health insurance premium; employees cover the remaining 20%.\nCoverage includes the employee plus spouse and up to 3 dependent children.\nDental: covered up to USD 1,500 per year per member.\nVision: covered up to USD 400 per year per member.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 1
+      }
+    },
+    {
+      "chunk_id": "665070e9b87b",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "year per member. Vision: covered up to USD 400 per year per member.\n\nLIFE INSURANCE\nGroup life insurance equal to 2\u00d7 your annual base salary, effective from day one of employment.\n\nPENSION / RETIREMENT SAVINGS\nCompany matches 5% of your base salary contributed to the company pension scheme.\nMatching contributions vest after 2 years of continuous service.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 2
+      }
+    },
+    {
+      "chunk_id": "6c0e68bd8ebc",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "the company pension scheme. Matching contributions vest after 2 years of continuous service.\n\nPERFORMANCE & SALARY REVIEW\nAnnual salary review conducted each March.\nPerformance bonus: up to 15% of annual salary, based on individual KPIs and company performance.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 3
+      }
+    },
+    {
+      "chunk_id": "e65d00bfe33b",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "up to 15% of annual salary, based on individual KPIs and company performance.\n\nPROFESSIONAL DEVELOPMENT\nTraining budget of USD 2,000 per employee per year for approved courses, certifications, or conferences.\nUnused training budget does not carry forward.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 4
+      }
+    },
+    {
+      "chunk_id": "a04ae052f5cb",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "for approved courses, certifications, or conferences. Unused training budget does not carry forward.\n\nWELLNESS BENEFITS\nGym membership subsidy: USD 50 per month reimbursed upon presentation of receipt.\nEmployee Assistance Programme (EAP): up to 8 free confidential counselling sessions per year.\nAnnual health screening: fully funded, scheduled each October.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 5
+      }
+    },
+    {
+      "chunk_id": "43c04163b6ce",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "confidential counselling sessions per year. Annual health screening: fully funded, scheduled each October.\n\nALLOWANCES\nTransport allowance: USD 200 per month.\nPhone allowance: USD 80 per month (Manager grade and above).",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 6
+      }
+    },
+    {
+      "chunk_id": "47ceb5c373c9",
+      "source_doc": "benefits_guide",
+      "source_file": "demo_data\\hr_policy\\benefits_guide.txt",
+      "text": "200 per month. Phone allowance: USD 80 per month (Manager grade and above).\n\nENROLLMENT\nNew employees must enrol in benefits within 30 days of their start date.\nAnnual open enrollment window: 1\u201331 October.\nContact hr.benefits@oceanai-shipping.com or Ext 2201 for assistance.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 7
+      }
+    },
+    {
+      "chunk_id": "6780932635a4",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "OceanAI Shipping Ltd \u2014 Shore Staff Code of Conduct\nPolicy Ref: HR-POL-002 | Version: 2.1 | Effective: 1 March 2025\n\n1. PURPOSE\nThis Code of Conduct establishes the standards of behaviour expected of all shore-based employees.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 0
+      }
+    },
+    {
+      "chunk_id": "377a9ffafba6",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "Code of Conduct establishes the standards of behaviour expected of all shore-based employees.\n\n2. WORKPLACE BEHAVIOUR\nAll employees must treat colleagues, clients, and visitors with dignity, respect, and professionalism.\nHarassment, bullying, and discrimination based on race, gender, age, religion, disability, or sexual orientation are strictly prohibited and constitute grounds for immediate dismissal.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 1
+      }
+    },
+    {
+      "chunk_id": "7845cecbc64c",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "disability, or sexual orientation are strictly prohibited and constitute grounds for immediate dismissal.\n\n3. DRESS CODE\nMonday to Thursday: Business casual (collared shirts, tailored trousers, closed-toe shoes; no jeans or trainers).\nFriday: Smart casual (clean jeans permitted; no shorts, flip-flops, or sleeveless tops).\nClient-facing days: Business formal regardless of day.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 2
+      }
+    },
+    {
+      "chunk_id": "85604b709c3a",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "no shorts, flip-flops, or sleeveless tops). Client-facing days: Business formal regardless of day.\n\n4. WORKING HOURS\nCore hours: 9:00 AM to 5:00 PM, Monday to Friday.\nFlexible start: Employees may start between 7:30 AM and 10:00 AM and adjust end time accordingly.\nRemote work: Eligible after 6 months of tenure. Up to 2 days per week, subject to manager approval and business needs.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 3
+      }
+    },
+    {
+      "chunk_id": "eb8480a2a14c",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "Up to 2 days per week, subject to manager approval and business needs.\n\n5. CONFIDENTIALITY\nAll employees must sign the company's Non-Disclosure Agreement (NDA) before commencing work.\nVessel positions, cargo details, client contracts, and financial information are strictly confidential.\nDisclosure of such information to external parties without written authorisation is a dismissible offence.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 4
+      }
+    },
+    {
+      "chunk_id": "0094c7236b79",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "of such information to external parties without written authorisation is a dismissible offence.\n\n6. SOCIAL MEDIA\nDo not share company-sensitive information on social media.\nPhotographs of vessels, cargo, or port operations may not be posted without prior written approval from the Communications department.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 5
+      }
+    },
+    {
+      "chunk_id": "f513dc08c0ea",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "operations may not be posted without prior written approval from the Communications department.\n\n7. CONFLICTS OF INTEREST\nEmployees must disclose any financial interest in a competitor or supplier to the Compliance team within 14 days of the interest arising.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 6
+      }
+    },
+    {
+      "chunk_id": "00af15457ef7",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "or supplier to the Compliance team within 14 days of the interest arising.\n\n8. DISCIPLINARY PROCESS\nStage 1: Verbal warning (documented).\nStage 2: Written warning (retained on file for 12 months).\nStage 3: Final written warning.\nStage 4: Dismissal (with right of appeal within 10 working days).",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 7
+      }
+    },
+    {
+      "chunk_id": "380fd4dbe4f3",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "written warning. Stage 4: Dismissal (with right of appeal within 10 working days).\n\n9. ETHICS HOTLINE\nEmployees may report concerns anonymously via the Ethics Hotline: 1800-ETHICS (1800-384427), available 24 hours a day, 7 days a week.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 8
+      }
+    },
+    {
+      "chunk_id": "d46a3facf5cf",
+      "source_doc": "code_of_conduct",
+      "source_file": "demo_data\\hr_policy\\code_of_conduct.txt",
+      "text": "Ethics Hotline: 1800-ETHICS (1800-384427), available 24 hours a day, 7 days a week.\n\n10. ZERO TOLERANCE\nThe following will result in immediate dismissal without notice: discrimination, sexual harassment, substance use at work, theft or fraud, and wilful damage to company property.\n\nCONTACT: compliance@oceanai-shipping.com | Ext: 3300",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 9
+      }
+    },
+    {
+      "chunk_id": "e7a1fff681f3",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "OceanAI Shipping Ltd \u2014 Shore Staff Leave Policy\nEffective Date: 1 January 2025 | Policy Ref: HR-POL-001 | Version: 3.2\n\n1. PURPOSE\nThis policy sets out the leave entitlements and procedures for all shore-based employees of OceanAI Shipping Ltd.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 0
+      }
+    },
+    {
+      "chunk_id": "a53ecb391782",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "the leave entitlements and procedures for all shore-based employees of OceanAI Shipping Ltd.\n\n2. ANNUAL LEAVE\nEmployees with less than 5 years of service are entitled to 25 days of annual leave per calendar year.\nEmployees with 5 or more years of service are entitled to 30 days of annual leave per calendar year.\nLeave year runs from 1 January to 31 December.\nA maximum of 10 days may be carried forward to the following year; unused leave beyond this will be forfeited.\nLeave must be applied for via the HR Portal at least 2 weeks in advance.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 1
+      }
+    },
+    {
+      "chunk_id": "7b78f1dce782",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "be applied for via the HR Portal at least 2 weeks in advance.\n\n3. SICK LEAVE\nAll employees are entitled to 10 days of paid sick leave per year.\nA self-certification form is sufficient for absences of 1\u20133 consecutive days.\nA medical certificate from a registered physician is required for absences exceeding 3 consecutive days.\nSick leave cannot be carried forward.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 2
+      }
+    },
+    {
+      "chunk_id": "ae4baef48c5c",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "required for absences exceeding 3 consecutive days. Sick leave cannot be carried forward.\n\n4. MATERNITY LEAVE\nEligible employees are entitled to 16 weeks of paid maternity leave, followed by up to 12 weeks of unpaid maternity leave.\nEmployees must notify HR at least 8 weeks before the expected date of delivery.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 3
+      }
+    },
+    {
+      "chunk_id": "efd9216cbdd0",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "must notify HR at least 8 weeks before the expected date of delivery.\n\n5. PATERNITY LEAVE\nMale employees are entitled to 2 weeks (10 working days) of paid paternity leave within 8 weeks of the child's birth.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 4
+      }
+    },
+    {
+      "chunk_id": "ff34d705d188",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "working days) of paid paternity leave within 8 weeks of the child's birth.\n\n6. COMPASSIONATE LEAVE\n5 days of paid compassionate leave is granted on the death of an immediate family member (spouse, child, parent, sibling).\n3 days for the death of a grandparent or parent-in-law.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 5
+      }
+    },
+    {
+      "chunk_id": "1e5a91495f4e",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "child, parent, sibling). 3 days for the death of a grandparent or parent-in-law.\n\n7. PUBLIC HOLIDAYS\nEmployees are entitled to 12 gazetted public holidays per year plus 3 floating holidays.\nFloating holidays must be taken within the same calendar year and cannot be carried over.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 6
+      }
+    },
+    {
+      "chunk_id": "2abac7afdeb8",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "must be taken within the same calendar year and cannot be carried over.\n\n8. LEAVE APPLICATION PROCESS\nStep 1: Log in to the HR Portal (portal.oceanai-hr.com).\nStep 2: Select \"Apply for Leave\" and choose leave type.\nStep 3: Enter dates and reason; submit for manager approval.\nStep 4: Approval or rejection will be communicated within 3 business days.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 7
+      }
+    },
+    {
+      "chunk_id": "aab2a8112e09",
+      "source_doc": "leave_policy",
+      "source_file": "demo_data\\hr_policy\\leave_policy.txt",
+      "text": "approval. Step 4: Approval or rejection will be communicated within 3 business days.\n\n9. CONTACT\nFor questions, contact hr@oceanai-shipping.com or call HR at extension 2200.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 8
+      }
+    }
+  ]
+}

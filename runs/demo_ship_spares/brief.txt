@@ -1,0 +1,1 @@
+I need a procurement assistant for ship maintenance engineers who need to look up marine spare parts, check prices and stock availability, calculate order totals, and understand ordering procedures and delivery timelines from Pacific Marine Supplies Pte Ltd. The assistant should refuse questions outside procurement and marine spare parts.

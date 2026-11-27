@@ -1,0 +1,12 @@
+{
+  "agent_name": "HRPolicyAssistant",
+  "iteration": 2,
+  "total_cases": 0,
+  "pass_rate": 0.0,
+  "avg_score": 0.0,
+  "scores_by_category": {},
+  "failure_category_counts": {},
+  "scores": [],
+  "passing_cases": [],
+  "failing_cases": []
+}

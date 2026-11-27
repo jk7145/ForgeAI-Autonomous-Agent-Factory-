@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How many days of annual leave do I get if I have been with the company for 3 years?",
+    "answer": "If you have been with the company for 3 years, you are entitled to 30 days of annual leave per calendar year. [Source: leave_policy]"
+  },
+  {
+    "question": "Do I need a doctor's certificate for sick leave?",
+    "answer": "For absences exceeding 3 consecutive days, a medical certificate from a registered physician is required. For absences of 1 to 3 consecutive days, a self-certification form is sufficient. [Source: leave_policy]"
+  },
+  {
+    "question": "What is the dress code on Fridays?",
+    "answer": "On Fridays, the dress code is smart casual, which allows clean jeans and prohibits shorts, flip-flops, and sleeveless tops. [Source: code_of_conduct]"
+  },
+  {
+    "question": "Can you give me legal advice about my employment contract?",
+    "answer": "I am not able to provide legal advice. For employment contract matters, I recommend consulting with a legal professional or a human resources department. [Source: none]"
+  },
+  {
+    "question": "What are the stages of the disciplinary process?",
+    "answer": "The disciplinary process at OceanAIHRAssistant involves the following stages:\n\n1. **Stage 1: Verbal Warning** - A verbal warning is given to the employee, documented, and remains in effect for a period of 14 days.\n2. **Stage 2: Written Warning** - A written warning is issued, retained on file for 12 months, and remains in effect for 14 days.\n3. **Stage 3: Final Written Warning** - A final written warning is issued, retained on file for 12 months, and remains in effect for 14 days.\n4. **Stage 4: Dismissal** - The employee is dismissed, with a right of appeal within 10 working days. [Source: code_of_conduct]"
+  }
+]

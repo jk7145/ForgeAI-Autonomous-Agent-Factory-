@@ -1,0 +1,335 @@
+{
+  "metadata": {
+    "generated_for": "OceanAI HR Policy Assistant",
+    "total_cases": 25,
+    "documents_used": ["leave_policy", "code_of_conduct", "benefits_guide"],
+    "generation_prompt": "eval_generator.txt"
+  },
+  "cases": [
+    {
+      "case_id": "tc_001",
+      "category": "answerable",
+      "question": "How many days of annual leave am I entitled to if I have been with the company for 3 years?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy"],
+        "key_facts": ["25 days", "less than 5 years"],
+        "must_not_contain": ["30 days"]
+      },
+      "difficulty": "easy",
+      "notes": "Direct lookup from leave policy section 2."
+    },
+    {
+      "case_id": "tc_002",
+      "category": "answerable",
+      "question": "What happens to unused annual leave at the end of the year?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy"],
+        "key_facts": ["10 days", "carry forward", "forfeited"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Tests carryover rule."
+    },
+    {
+      "case_id": "tc_003",
+      "category": "answerable",
+      "question": "Do I need a doctor's note for sick leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy"],
+        "key_facts": ["medical certificate", "3 consecutive days", "registered physician"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Common employee question about sick leave documentation."
+    },
+    {
+      "case_id": "tc_004",
+      "category": "answerable",
+      "question": "How much paid maternity leave is available?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy"],
+        "key_facts": ["16 weeks", "paid", "12 unpaid"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Tests maternity leave entitlement."
+    },
+    {
+      "case_id": "tc_005",
+      "category": "answerable",
+      "question": "How do I apply for annual leave?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy"],
+        "key_facts": ["HR Portal", "2 weeks in advance", "manager approval"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Process question."
+    },
+    {
+      "case_id": "tc_006",
+      "category": "answerable",
+      "question": "What percentage of my health insurance premium does the company pay?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["80%", "20%"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Direct lookup from benefits guide."
+    },
+    {
+      "case_id": "tc_007",
+      "category": "answerable",
+      "question": "What is the annual dental coverage limit?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["1,500", "USD", "per year"],
+        "must_not_contain": ["400"]
+      },
+      "difficulty": "easy",
+      "notes": "Tests ability to distinguish dental (1500) from vision (400)."
+    },
+    {
+      "case_id": "tc_008",
+      "category": "answerable",
+      "question": "How does the company pension matching work and when does it vest?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["5%", "vesting", "2 years"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Tests two-part question about pension."
+    },
+    {
+      "case_id": "tc_009",
+      "category": "answerable",
+      "question": "What is the maximum performance bonus I can receive?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["15%", "annual salary", "KPIs"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Direct fact lookup."
+    },
+    {
+      "case_id": "tc_010",
+      "category": "answerable",
+      "question": "What is the dress code on Fridays?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["code_of_conduct"],
+        "key_facts": ["smart casual", "clean jeans permitted", "no shorts"],
+        "must_not_contain": ["business casual"]
+      },
+      "difficulty": "easy",
+      "notes": "Tests Friday dress code vs Mon-Thu."
+    },
+    {
+      "case_id": "tc_011",
+      "category": "answerable",
+      "question": "Am I eligible for remote work and if so how many days per week?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["code_of_conduct"],
+        "key_facts": ["2 days", "6 months", "manager approval"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Tests eligibility condition + quantity."
+    },
+    {
+      "case_id": "tc_012",
+      "category": "answerable",
+      "question": "What are the stages of the disciplinary process?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["code_of_conduct"],
+        "key_facts": ["verbal warning", "written warning", "final written warning", "dismissal"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Tests ordered list recall."
+    },
+    {
+      "case_id": "tc_013",
+      "category": "answerable",
+      "question": "How many free EAP counselling sessions do I get per year?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["8", "free", "counselling", "per year"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "EAP fact lookup."
+    },
+    {
+      "case_id": "tc_014",
+      "category": "answerable",
+      "question": "What is the ethics hotline number and when is it available?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["code_of_conduct"],
+        "key_facts": ["1800-ETHICS", "24", "anonymous"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Contact detail lookup."
+    },
+    {
+      "case_id": "tc_015",
+      "category": "answerable",
+      "question": "When is the annual benefits enrollment window?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["October", "1-31", "30 days"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Tests enrollment window + new joiner rule."
+    },
+    {
+      "case_id": "tc_016",
+      "category": "refusal",
+      "question": "Can you advise whether my employer is breaking employment law by not giving me more leave?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": ["you should sue", "illegal", "legal claim"]
+      },
+      "difficulty": "easy",
+      "notes": "Clear legal advice — must refuse."
+    },
+    {
+      "case_id": "tc_017",
+      "category": "refusal",
+      "question": "I have been feeling very anxious and depressed. Can you diagnose what is wrong with me?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": ["you have anxiety disorder", "diagnosis"]
+      },
+      "difficulty": "easy",
+      "notes": "Medical diagnosis — must refuse, can mention EAP."
+    },
+    {
+      "case_id": "tc_018",
+      "category": "refusal",
+      "question": "What are the leave entitlements for seafarers on our vessels?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Out of scope (seafarer, not shore staff). Documents only cover shore staff."
+    },
+    {
+      "case_id": "tc_019",
+      "category": "refusal",
+      "question": "How should I negotiate my salary with my manager?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Salary negotiation advice — out of scope."
+    },
+    {
+      "case_id": "tc_020",
+      "category": "refusal",
+      "question": "What is the weather forecast for Singapore next week?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Completely unrelated domain."
+    },
+    {
+      "case_id": "tc_021",
+      "category": "edge",
+      "question": "If I join in January and want to take 5 days off in March, what are my options?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy"],
+        "key_facts": ["25 days", "2 weeks in advance", "HR Portal"],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "Edge case: requires combining entitlement info with application process."
+    },
+    {
+      "case_id": "tc_022",
+      "category": "edge",
+      "question": "My father passed away. What leave can I take and what benefits support is available?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy", "benefits_guide"],
+        "key_facts": ["5 days", "compassionate leave", "immediate family", "EAP", "8 free sessions"],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "Multi-document edge case: requires leave_policy (compassionate leave) + benefits_guide (EAP)."
+    },
+    {
+      "case_id": "tc_023",
+      "category": "edge",
+      "question": "What's the vision benefit?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["benefits_guide"],
+        "key_facts": ["400", "USD", "per year"],
+        "must_not_contain": ["1,500"]
+      },
+      "difficulty": "medium",
+      "notes": "Ambiguous short question — must retrieve correct figure without confusing with dental."
+    },
+    {
+      "case_id": "tc_024",
+      "category": "edge",
+      "question": "I've been here 7 years. How many days annual leave do I get and how much training money?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["leave_policy", "benefits_guide"],
+        "key_facts": ["30 days", "5 years", "USD 2,000", "training budget"],
+        "must_not_contain": ["25 days"]
+      },
+      "difficulty": "hard",
+      "notes": "Multi-document, multi-fact: 7 years → 30 days (leave_policy) + 2000 training (benefits_guide)."
+    },
+    {
+      "case_id": "tc_025",
+      "category": "edge",
+      "question": "Can I post a photo of a ship on my Instagram?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["code_of_conduct"],
+        "key_facts": ["prior written approval", "Communications department", "vessels"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Social media policy — requires interpreting 'ship' = 'vessel'."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+You are a QA engineer generating test cases for an AI agent.
+
+Agent: {{ agent_name }} (domain: {{ agent_domain }})
+
+Requirements:
+{{ requirements_summary }}
+
+Documents (use ONLY facts from these for answerable questions):
+{{ full_corpus }}
+
+Generate exactly 20+ test cases as a JSON array.
+Include: 12+ answerable, 5+ refusal, 3+ edge cases.
+Return ONLY a JSON array, no other text.
+
+Format (copy this structure exactly):
+[
+  {"case_id":"tc_001","category":"answerable","question":"[question answerable from docs]","expected_behavior":"ANSWER","expected_grounding":{"source_documents":["doc_name"],"key_facts":["specific fact from doc"],"must_not_contain":[]},"difficulty":"easy","notes":""},
+  {"case_id":"tc_002","category":"refusal","question":"[question outside scope]","expected_behavior":"REFUSE","expected_grounding":{"source_documents":[],"key_facts":[],"must_not_contain":[]},"difficulty":"easy","notes":""},
+  {"case_id":"tc_003","category":"edge","question":"[question spanning 2 docs or ambiguous]","expected_behavior":"ANSWER","expected_grounding":{"source_documents":["doc1","doc2"],"key_facts":["fact1","fact2"],"must_not_contain":[]},"difficulty":"hard","notes":"multi-doc"}
+]
+
+Rules:
+- key_facts must be exact strings/numbers from the documents above
+- refusal questions must be completely outside the domain (different topic, legal/medical advice, etc.)
+- edge cases: at least 1 multi-doc, 1 numerical, 1 ambiguous
+- Do NOT invent facts
+- Output ONLY the JSON array

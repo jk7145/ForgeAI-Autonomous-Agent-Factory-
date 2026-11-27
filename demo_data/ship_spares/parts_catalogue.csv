@@ -1,0 +1,27 @@
+part_number,description,category,unit_price_usd,stock_qty,lead_time_days,supplier,oem_part,compatibility
+ENG-001,Fuel Injector Nozzle Type-A,Engine Parts,245.00,12,5,Pacific Marine Supplies,Yes,MAN B&W S50ME-C
+ENG-002,Piston Ring Set (3-ring),Engine Parts,890.00,8,7,Pacific Marine Supplies,Yes,Wartsila 12V46
+ENG-003,Turbocharger Bearing Kit,Engine Parts,1250.00,4,10,Pacific Marine Supplies,No,ABB VTR Series
+ENG-004,Fuel Pump Plunger,Engine Parts,320.00,15,5,Pacific Marine Supplies,Yes,MAN B&W S50ME-C
+ENG-005,Cylinder Liner,Engine Parts,2800.00,2,14,Pacific Marine Supplies,Yes,Wartsila RT-flex96C
+ENG-006,Connecting Rod Bearing,Engine Parts,175.00,20,5,Pacific Marine Supplies,No,Universal
+ENG-007,Exhaust Valve Seat,Engine Parts,680.00,6,8,Pacific Marine Supplies,Yes,MAN B&W
+NAV-001,GPS Antenna Marine Grade,Navigation,340.00,10,7,Pacific Marine Supplies,No,NMEA 2000 compatible
+NAV-002,Radar Magnetron 25kW,Navigation,1850.00,3,14,Pacific Marine Supplies,Yes,JRC JMA-9000 Series
+NAV-003,AIS Transponder Class A,Navigation,2200.00,5,10,Pacific Marine Supplies,No,IMO compliant
+NAV-004,Chart Plotter Display 15in,Navigation,1400.00,4,12,Pacific Marine Supplies,No,NMEA 2000
+SAF-001,Immersion Suit Adult Large,Safety,280.00,25,5,Pacific Marine Supplies,No,SOLAS approved
+SAF-002,EPIRB 406MHz,Safety,620.00,8,7,Pacific Marine Supplies,No,SOLAS/COSPAS-SARSAT
+SAF-003,Fire Hose 65mm x 15m,Safety,95.00,30,3,Pacific Marine Supplies,No,ISO 14557
+SAF-004,CO2 Extinguisher 9kg,Safety,185.00,20,5,Pacific Marine Supplies,No,SOLAS approved
+SAF-005,Lifebuoy with Line,Safety,75.00,40,3,Pacific Marine Supplies,No,SOLAS approved
+DECK-001,Windlass Motor 11kW,Deck Machinery,3200.00,2,21,Pacific Marine Supplies,No,24V DC
+DECK-002,Mooring Winch Brake Pad Set,Deck Machinery,420.00,10,7,Pacific Marine Supplies,No,Universal fit
+DECK-003,Anchor Chain 76mm Grade U3,Deck Machinery,185.00,50,14,Pacific Marine Supplies,No,Per meter
+ELEC-001,Main Distribution Panel 24V,Electrical,1100.00,3,14,Pacific Marine Supplies,No,Marine grade IP65
+ELEC-002,Battery Bank 200Ah AGM,Electrical,580.00,8,7,Pacific Marine Supplies,No,12V deep cycle
+ELEC-003,Bilge Pump 2000GPH,Electrical,165.00,15,5,Pacific Marine Supplies,No,12V/24V
+ELEC-004,LED Navigation Light Set,Electrical,290.00,12,5,Pacific Marine Supplies,No,COLREGS compliant
+FILT-001,Fuel Oil Filter Element Fine,Filters,45.00,100,3,Pacific Marine Supplies,No,10 micron
+FILT-002,Lube Oil Filter Cartridge,Filters,38.00,80,3,Pacific Marine Supplies,No,Various engines
+FILT-003,Sea Water Strainer Basket,Filters,125.00,25,5,Pacific Marine Supplies,No,50mm connection

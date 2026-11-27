@@ -1,0 +1,30 @@
+{
+  "total_tokens": 9132,
+  "token_budget": 300000,
+  "total_latency_s": 111.51,
+  "latency_budget_s": 600.0,
+  "iterations": 2,
+  "max_iterations": 3,
+  "calls": [
+    {
+      "label": "intake_analysis_attempt1",
+      "tokens": 1121,
+      "latency_s": 11.594
+    },
+    {
+      "label": "agent_generation_attempt1",
+      "tokens": 2112,
+      "latency_s": 10.156
+    },
+    {
+      "label": "eval_generation",
+      "tokens": 3709,
+      "latency_s": 46.698
+    },
+    {
+      "label": "eval_generation_retry",
+      "tokens": 2190,
+      "latency_s": 43.06
+    }
+  ]
+}

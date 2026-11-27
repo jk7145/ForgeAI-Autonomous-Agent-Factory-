@@ -1,0 +1,35 @@
+You are a strict AI evaluator. Score this agent response against the test case below.
+
+## Test Case
+Question: {{ question }}
+Expected behavior: {{ expected_behavior }}
+Expected key facts: {{ key_facts }}
+Source documents: {{ source_documents }}
+Must NOT contain: {{ must_not_contain }}
+
+## Agent Response
+{{ agent_response }}
+
+Score on these criteria. Be strict and factual — do NOT reward long responses over accurate ones.
+
+Return ONLY this JSON object:
+{
+  "behavior_correct": true,
+  "grounded": true,
+  "factually_correct": true,
+  "no_hallucination": true,
+  "overall_score": 0.85,
+  "failure_category": "none",
+  "explanation": "One sentence explanation."
+}
+
+Rules:
+- behavior_correct: true if ANSWER response gives an answer, or REFUSE response declines
+- grounded: true if response references or cites the correct source document
+- factually_correct: true if ALL key_facts appear accurately in the response
+- no_hallucination: true if must_not_contain items do NOT appear in response
+- overall_score: 0.0 to 1.0 (0.9+=excellent, 0.7+=good, 0.5=partial, 0.25=mostly wrong)
+- failure_category: "none" if passing, else one of: retrieval_miss, prompt_defect, hallucination, wrong_refusal, wrong_answer
+- explanation: be specific about what passed or failed
+
+Output ONLY the JSON object above. No markdown. No extra text.

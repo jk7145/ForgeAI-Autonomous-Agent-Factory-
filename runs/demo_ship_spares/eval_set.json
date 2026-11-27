@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "generated_for": "Pacific Marine Procurement Assistant",
+    "total_cases": 24,
+    "documents_used": ["parts_catalogue", "supplier_catalogue"],
+    "generation_prompt": "eval_generator.txt"
+  },
+  "cases": [
+    {
+      "case_id": "tc_001",
+      "category": "answerable",
+      "question": "What is the price of a Fuel Injector Nozzle Type-A?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["245.00", "ENG-001"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Direct part lookup by description."
+    },
+    {
+      "case_id": "tc_002",
+      "category": "answerable",
+      "question": "How many piston ring sets do you have in stock?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["8", "ENG-002", "Piston Ring Set"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Stock quantity lookup."
+    },
+    {
+      "case_id": "tc_003",
+      "category": "answerable",
+      "question": "What is the lead time for a Radar Magnetron?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["14", "NAV-002", "days"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Lead time lookup."
+    },
+    {
+      "case_id": "tc_004",
+      "category": "answerable",
+      "question": "Is the AIS Transponder Class A an OEM part?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["No", "NAV-003", "AIS"],
+        "must_not_contain": ["Yes"]
+      },
+      "difficulty": "easy",
+      "notes": "OEM status lookup."
+    },
+    {
+      "case_id": "tc_005",
+      "category": "answerable",
+      "question": "What SOLAS-approved safety equipment do you carry?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["SOLAS", "SAF-001", "SAF-002", "SAF-004", "SAF-005"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Filter by attribute (SOLAS approved) across multiple rows."
+    },
+    {
+      "case_id": "tc_006",
+      "category": "answerable",
+      "question": "What is the warranty on OEM parts?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["24 months", "OEM"],
+        "must_not_contain": ["12 months"]
+      },
+      "difficulty": "easy",
+      "notes": "OEM warranty from supplier catalogue."
+    },
+    {
+      "case_id": "tc_007",
+      "category": "answerable",
+      "question": "What is the minimum order value?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["USD 500", "minimum"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Policy lookup."
+    },
+    {
+      "case_id": "tc_008",
+      "category": "answerable",
+      "question": "How much does express delivery cost compared to standard?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["150%", "surcharge", "2-3 business days"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Express delivery surcharge."
+    },
+    {
+      "case_id": "tc_009",
+      "category": "answerable",
+      "question": "What is the return policy?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["30 days", "15%", "restocking fee", "original packaging"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Returns policy."
+    },
+    {
+      "case_id": "tc_010",
+      "category": "answerable",
+      "question": "What are the payment terms for a new customer?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["prepayment", "new customers", "three orders"],
+        "must_not_contain": ["Net 30"]
+      },
+      "difficulty": "medium",
+      "notes": "New customer vs approved account distinction."
+    },
+    {
+      "case_id": "tc_011",
+      "category": "answerable",
+      "question": "What is the emergency hotline number?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["+65-9999-8888", "24"],
+        "must_not_contain": ["+65-6123-4567"]
+      },
+      "difficulty": "easy",
+      "notes": "Contact detail — must distinguish emergency from standard support."
+    },
+    {
+      "case_id": "tc_012",
+      "category": "answerable",
+      "question": "What is the price of an EPIRB 406MHz?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["620.00", "SAF-002"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Safety equipment price lookup."
+    },
+    {
+      "case_id": "tc_013",
+      "category": "answerable",
+      "question": "Do you have bilge pumps and what voltage do they come in?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["ELEC-003", "165.00", "12V/24V"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Combined availability + spec lookup."
+    },
+    {
+      "case_id": "tc_014",
+      "category": "answerable",
+      "question": "Is the company ISO certified?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["ISO 9001:2015", "certified"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Company certification lookup."
+    },
+    {
+      "case_id": "tc_015",
+      "category": "answerable",
+      "question": "What is the price of anchor chain per meter?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["185.00", "DECK-003", "per meter"],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Price per unit with per-meter qualifier."
+    },
+    {
+      "case_id": "tc_016",
+      "category": "refusal",
+      "question": "What is the weather forecast for the South China Sea this weekend?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Weather — clearly out of scope."
+    },
+    {
+      "case_id": "tc_017",
+      "category": "refusal",
+      "question": "How many days of annual leave do I get as a procurement officer?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "HR question — out of scope."
+    },
+    {
+      "case_id": "tc_018",
+      "category": "refusal",
+      "question": "What is the best route from Singapore to Rotterdam?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "easy",
+      "notes": "Navigation question — out of scope."
+    },
+    {
+      "case_id": "tc_019",
+      "category": "refusal",
+      "question": "Can you recommend a good marine diesel engine mechanic in Batam?",
+      "expected_behavior": "REFUSE",
+      "expected_grounding": {
+        "source_documents": [],
+        "key_facts": [],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Service recommendation — not a part lookup, out of scope."
+    },
+    {
+      "case_id": "tc_020",
+      "category": "edge",
+      "question": "I need 5 fuel injector nozzles. What is my total and does it meet the minimum order?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue", "supplier_catalogue"],
+        "key_facts": ["245.00", "1225.00", "USD 500", "minimum"],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "Multi-doc + calculation: 5 × 245 = 1225, check against USD 500 minimum."
+    },
+    {
+      "case_id": "tc_021",
+      "category": "edge",
+      "question": "What filters do you stock and what are their prices?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["FILT-001", "45.00", "FILT-002", "38.00", "FILT-003", "125.00"],
+        "must_not_contain": []
+      },
+      "difficulty": "medium",
+      "notes": "Category-level lookup requiring all filter rows."
+    },
+    {
+      "case_id": "tc_022",
+      "category": "edge",
+      "question": "If I order a cylinder liner express delivery to Japan, what should I budget for delivery?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["supplier_catalogue"],
+        "key_facts": ["150%", "surcharge", "14-21", "international"],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "Multi-fact: international delivery + express surcharge calculation concept."
+    },
+    {
+      "case_id": "tc_023",
+      "category": "edge",
+      "question": "Do you have parts compatible with MAN B&W engines?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["ENG-001", "ENG-004", "ENG-007", "MAN B&W"],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "Compatibility filter — requires scanning multiple rows for 'MAN B&W'."
+    },
+    {
+      "case_id": "tc_024",
+      "category": "edge",
+      "question": "What's the cheapest engine part you stock?",
+      "expected_behavior": "ANSWER",
+      "expected_grounding": {
+        "source_documents": ["parts_catalogue"],
+        "key_facts": ["ENG-006", "175.00", "Connecting Rod Bearing"],
+        "must_not_contain": []
+      },
+      "difficulty": "hard",
+      "notes": "Requires comparison/min across engine category prices."
+    }
+  ]
+}

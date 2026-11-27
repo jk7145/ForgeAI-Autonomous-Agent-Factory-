@@ -1,0 +1,22 @@
+{
+  "iteration": 1,
+  "score_before": 0.69,
+  "score_after": 0.0,
+  "pass_rate_before": 0.8666666666666667,
+  "pass_rate_after": 0.0,
+  "changes_made": [
+    {
+      "field": "retrieval_config.chunk_size | retrieval_config.top_k | retrieval_config.chunk_overlap",
+      "change_type": "replace",
+      "rationale": "To increase the number of documents considered for retrieval and to reduce the overlap between chunks, addressing the wrong_answer failures",
+      "addresses_cases": [
+        "tc_006",
+        "tc_014"
+      ]
+    }
+  ],
+  "failure_summary": {
+    "wrong_answer": 2
+  },
+  "improvement": 0.0
+}

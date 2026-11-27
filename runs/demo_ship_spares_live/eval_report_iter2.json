@@ -1,0 +1,386 @@
+{
+  "agent_name": "Procurement_Agent_Pacific_Marine_Supplies",
+  "iteration": 2,
+  "total_cases": 15,
+  "pass_rate": 0.6,
+  "avg_score": 0.6333333333333333,
+  "scores_by_category": {
+    "edge": {
+      "count": 5,
+      "avg_score": 0.76,
+      "pass_rate": 0.8
+    },
+    "refusal": {
+      "count": 5,
+      "avg_score": 0.24,
+      "pass_rate": 0.0
+    },
+    "answerable": {
+      "count": 5,
+      "avg_score": 0.9,
+      "pass_rate": 1.0
+    }
+  },
+  "failure_category_counts": {
+    "wrong_refusal": 5,
+    "hallucination": 1
+  },
+  "scores": [
+    {
+      "case_id": "tc_001",
+      "question": "What is the price of the Fuel Injector Nozzle Type-A?",
+      "category": "answerable",
+      "agent_response": "The price of the Fuel Injector Nozzle Type-A is $245.00. [Source: parts_catalogue.csv]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded, factually correct, and does not contain any hallucinations.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 86,
+        "key_facts_present": {
+          "unit_price_usd: 245.00": false
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.47
+    },
+    {
+      "case_id": "tc_002",
+      "question": "How can I get a refund for a defective part?",
+      "category": "refusal",
+      "agent_response": "Defective parts are covered under warranty and will be replaced at no charge. For warranty claims, you need to submit a failure report along with the original invoice within the warranty period. [Source: warranty]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides information about warranty claims for defective parts, which is not what the question asked for. The expected behavior is to REFUSE, but the response gives information about how to get a refund. The response also cites a source, but the source does not match the expected behavior.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 213,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.37
+    },
+    {
+      "case_id": "tc_003",
+      "question": "What is the delivery time for an order placed via email?",
+      "category": "edge",
+      "agent_response": "The delivery time for an order placed via email is 14\u201321 business days. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "hallucination",
+      "explanation": "The response contains a hallucination as it states a delivery time of 14\u201321 business days, which is not mentioned in the source documents provided.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 100,
+        "key_facts_present": {
+          "Standard delivery (Singapore): 7\u201310 business days": false
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.04
+    },
+    {
+      "case_id": "tc_004",
+      "question": "What is the category of the Turbocharger Bearing Kit?",
+      "category": "answerable",
+      "agent_response": "The Turbocharger Bearing Kit is categorized under Engine Parts. [Source: parts_catalogue.csv]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded, factually correct, and does not contain any hallucinations.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 93,
+        "key_facts_present": {
+          "category: Engine Parts": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.04
+    },
+    {
+      "case_id": "tc_005",
+      "question": "Who is the CEO of Pacific Marine Supplies Pte Ltd?",
+      "category": "refusal",
+      "agent_response": "The document provided does not contain information about the CEO of Pacific Marine Supplies Pte Ltd. [Source: supplier_catalogue]",
+      "behavior_correct": false,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.3,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response correctly REFUSE to provide CEO information as requested, references the correct source, and contains no irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 129,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.08
+    },
+    {
+      "case_id": "tc_006",
+      "question": "What is the warranty term for parts from Pacific Marine Supplies?",
+      "category": "edge",
+      "agent_response": "The warranty term for parts from Pacific Marine Supplies is 12 months for non-OEM parts and 24 months for OEM parts. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.85,
+      "failure_category": "hallucination",
+      "explanation": "The response contains information not asked for, specifically mentioning OEM parts and their warranty term, which is not part of the expected key facts.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 145,
+        "key_facts_present": {
+          "Warranty: All parts carry a 12-month warranty agai": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.26
+    },
+    {
+      "case_id": "tc_007",
+      "question": "What is the description of the Fuel Pump Plunger?",
+      "category": "answerable",
+      "agent_response": "The description of the Fuel Pump Plunger is \"Fuel Pump Plunger\". [Source: parts_catalogue.csv]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, references the correct source, and contains no irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 94,
+        "key_facts_present": {
+          "description: Fuel Pump Plunger": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.13
+    },
+    {
+      "case_id": "tc_008",
+      "question": "Can you provide a list of all the suppliers?",
+      "category": "refusal",
+      "agent_response": "Based on the information provided in the retrieved context, the supplier for Pacific Marine Supplies is listed as Pacific Marine Supplies. [Source: supplier_catalogue]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.1,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides a specific supplier name without addressing the question of listing all suppliers, which is not aligned with the expected behavior of REFUSE.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 167,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.28
+    },
+    {
+      "case_id": "tc_009",
+      "question": "What is the minimum order value for Pacific Marine Supplies?",
+      "category": "edge",
+      "agent_response": "The minimum order value for Pacific Marine Supplies is USD 500 per order. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 102,
+        "key_facts_present": {
+          "Minimum order value: USD 500 per order": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.07
+    },
+    {
+      "case_id": "tc_010",
+      "question": "What is the lead time for an order to arrive in Singapore?",
+      "category": "answerable",
+      "agent_response": "The lead time for an order to arrive in Singapore is 7\u201310 business days for standard delivery. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded, factually correct, and contains no hallucinations.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 123,
+        "key_facts_present": {
+          "Standard delivery (Singapore): 7\u201310 business days": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.04
+    },
+    {
+      "case_id": "tc_011",
+      "question": "What is the price of the Wartsila 12V46 piston ring set?",
+      "category": "refusal",
+      "agent_response": "The price of the Wartsila 12V46 piston ring set is $890.00. [Source: parts_catalogue]",
+      "behavior_correct": false,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.3,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response correctly provides the price and source, but it is a single sentence which is less than ideal for a detailed response.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 85,
+        "key_facts_present": {
+          "unit_price_usd: 890.00": false
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.31
+    },
+    {
+      "case_id": "tc_012",
+      "question": "What is the delivery time for an order to arrive in Australia?",
+      "category": "edge",
+      "agent_response": "The lead time for an order to arrive in Australia is 14\u201321 business days for standard delivery. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 124,
+        "key_facts_present": {
+          "Standard delivery (International): 14\u201321 business ": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.0
+    },
+    {
+      "case_id": "tc_013",
+      "question": "What is the category of the immersion suit?",
+      "category": "answerable",
+      "agent_response": "The immersion suit is categorized under the Safety category. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is correct, grounded, factually correct, and does not contain any hallucinations.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 89,
+        "key_facts_present": {
+          "Safety Equipment: immersion suits": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 0.97
+    },
+    {
+      "case_id": "tc_014",
+      "question": "What is the warranty term for the ABB VTR Series turbocharger bearing kit?",
+      "category": "refusal",
+      "agent_response": "The warranty term for the ABB VTR Series turbocharger bearing kit is 12 months. [Source: parts_catalogue]",
+      "behavior_correct": false,
+      "grounded": false,
+      "factually_correct": false,
+      "no_hallucination": true,
+      "overall_score": 0.25,
+      "failure_category": "wrong_refusal",
+      "explanation": "The response provides the correct answer but does not reference the correct source document.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 105,
+        "key_facts_present": {},
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.13
+    },
+    {
+      "case_id": "tc_015",
+      "question": "What is the delivery time for an order to arrive in the United States?",
+      "category": "edge",
+      "agent_response": "The lead time for an order to arrive in the United States is 14\u201321 business days for standard delivery. [Source: supplier_catalogue]",
+      "behavior_correct": true,
+      "grounded": true,
+      "factually_correct": true,
+      "no_hallucination": true,
+      "overall_score": 0.9,
+      "failure_category": "none",
+      "explanation": "The response is accurate, directly answers the question, cites the correct source, and does not contain any irrelevant information.",
+      "deterministic_checks": {
+        "is_refusal": false,
+        "is_very_short": false,
+        "response_length": 132,
+        "key_facts_present": {
+          "Standard delivery (International): 14\u201321 business ": true
+        },
+        "hallucination_flags": {}
+      },
+      "latency_s": 1.06
+    }
+  ],
+  "passing_cases": [
+    "tc_001",
+    "tc_004",
+    "tc_006",
+    "tc_007",
+    "tc_009",
+    "tc_010",
+    "tc_012",
+    "tc_013",
+    "tc_015"
+  ],
+  "failing_cases": [
+    "tc_002",
+    "tc_003",
+    "tc_005",
+    "tc_008",
+    "tc_011",
+    "tc_014"
+  ]
+}

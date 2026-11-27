@@ -1,0 +1,289 @@
+{
+  "config": {
+    "chunk_size": 400,
+    "chunk_overlap": 80,
+    "top_k": 5
+  },
+  "chunks": [
+    {
+      "chunk_id": "c2b956b66c23",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "CSV file: parts_catalogue.csv\nColumns: part_number, description, category, unit_price_usd, stock_qty, lead_time_days, supplier, oem_part, compatibility\nRow count: 26",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 0
+      }
+    },
+    {
+      "chunk_id": "a73149f8941b",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "Columns: part_number, description, category, unit_price_usd, stock_qty, lead_time_days, supplier, oem_part, compatibility Row count: 26\n\npart_number: ENG-001 | description: Fuel Injector Nozzle Type-A | category: Engine Parts | unit_price_usd: 245.00 | stock_qty: 12 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility: MAN B&W S50ME-C\npart_number: ENG-002 | descr",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 1
+      }
+    },
+    {
+      "chunk_id": "ba5e1485c3e0",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "es | oem_part: Yes | compatibility: MAN B&W S50ME-C\npart_number: ENG-002 | description: Piston Ring Set (3-ring) | category: Engine Parts | unit_price_usd: 890.00 | stock_qty: 8 | lead_time_days: 7 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility: Wartsila 12V46\npart_number: ENG-003 | description: Turbocharger Bearing Kit | category: Engine Parts | unit_price_usd: 1250.00 | stoc",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 2
+      }
+    },
+    {
+      "chunk_id": "b25396c0e8e2",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "rbocharger Bearing Kit | category: Engine Parts | unit_price_usd: 1250.00 | stock_qty: 4 | lead_time_days: 10 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: ABB VTR Series\npart_number: ENG-004 | description: Fuel Pump Plunger | category: Engine Parts | unit_price_usd: 320.00 | stock_qty: 15 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 3
+      }
+    },
+    {
+      "chunk_id": "3512ee923124",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "time_days: 5 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility: MAN B&W S50ME-C\npart_number: ENG-005 | description: Cylinder Liner | category: Engine Parts | unit_price_usd: 2800.00 | stock_qty: 2 | lead_time_days: 14 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility: Wartsila RT-flex96C\npart_number: ENG-006 | description: Connecting Rod Bearing | category: Engi",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 4
+      }
+    },
+    {
+      "chunk_id": "78e4e927f3aa",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "x96C\npart_number: ENG-006 | description: Connecting Rod Bearing | category: Engine Parts | unit_price_usd: 175.00 | stock_qty: 20 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: Universal\npart_number: ENG-007 | description: Exhaust Valve Seat | category: Engine Parts | unit_price_usd: 680.00 | stock_qty: 6 | lead_time_days: 8 | supplier: Pacific Marine Suppl",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 5
+      }
+    },
+    {
+      "chunk_id": "9115b4817ede",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "_usd: 680.00 | stock_qty: 6 | lead_time_days: 8 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility: MAN B&W\npart_number: NAV-001 | description: GPS Antenna Marine Grade | category: Navigation | unit_price_usd: 340.00 | stock_qty: 10 | lead_time_days: 7 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: NMEA 2000 compatible\npart_number: NAV-002 | description: Radar",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 6
+      }
+    },
+    {
+      "chunk_id": "70de6dac81d2",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "| compatibility: NMEA 2000 compatible\npart_number: NAV-002 | description: Radar Magnetron 25kW | category: Navigation | unit_price_usd: 1850.00 | stock_qty: 3 | lead_time_days: 14 | supplier: Pacific Marine Supplies | oem_part: Yes | compatibility: JRC JMA-9000 Series\npart_number: NAV-003 | description: AIS Transponder Class A | category: Navigation | unit_price_usd: 2200.00 | stock_qty: 5 | lead",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 7
+      }
+    },
+    {
+      "chunk_id": "504148ea60db",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "r Class A | category: Navigation | unit_price_usd: 2200.00 | stock_qty: 5 | lead_time_days: 10 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: IMO compliant\npart_number: NAV-004 | description: Chart Plotter Display 15in | category: Navigation | unit_price_usd: 1400.00 | stock_qty: 4 | lead_time_days: 12 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: NMEA 20",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 8
+      }
+    },
+    {
+      "chunk_id": "6e2a2e933bd0",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": ": 12 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: NMEA 2000\npart_number: SAF-001 | description: Immersion Suit Adult Large | category: Safety | unit_price_usd: 280.00 | stock_qty: 25 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: SOLAS approved\npart_number: SAF-002 | description: EPIRB 406MHz | category: Safety | unit_price_usd: 620.0",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 9
+      }
+    },
+    {
+      "chunk_id": "7d96bfd260a8",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": ": SAF-002 | description: EPIRB 406MHz | category: Safety | unit_price_usd: 620.00 | stock_qty: 8 | lead_time_days: 7 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: SOLAS/COSPAS-SARSAT\npart_number: SAF-003 | description: Fire Hose 65mm x 15m | category: Safety | unit_price_usd: 95.00 | stock_qty: 30 | lead_time_days: 3 | supplier: Pacific Marine Supplies | oem_part: No | compat",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 10
+      }
+    },
+    {
+      "chunk_id": "ff52d0c24c4e",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "| lead_time_days: 3 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: ISO 14557\npart_number: SAF-004 | description: CO2 Extinguisher 9kg | category: Safety | unit_price_usd: 185.00 | stock_qty: 20 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: SOLAS approved\npart_number: SAF-005 | description: Lifebuoy with Line | category: Safety | unit_",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 11
+      }
+    },
+    {
+      "chunk_id": "049c7e5b57cf",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "art_number: SAF-005 | description: Lifebuoy with Line | category: Safety | unit_price_usd: 75.00 | stock_qty: 40 | lead_time_days: 3 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: SOLAS approved\npart_number: DECK-001 | description: Windlass Motor 11kW | category: Deck Machinery | unit_price_usd: 3200.00 | stock_qty: 2 | lead_time_days: 21 | supplier: Pacific Marine Supplies |",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 12
+      }
+    },
+    {
+      "chunk_id": "e025f2621665",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "00.00 | stock_qty: 2 | lead_time_days: 21 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: 24V DC\npart_number: DECK-002 | description: Mooring Winch Brake Pad Set | category: Deck Machinery | unit_price_usd: 420.00 | stock_qty: 10 | lead_time_days: 7 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: Universal fit\npart_number: DECK-003 | description: Anchor Chai",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 13
+      }
+    },
+    {
+      "chunk_id": "ea5daa1701eb",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "| compatibility: Universal fit\npart_number: DECK-003 | description: Anchor Chain 76mm Grade U3 | category: Deck Machinery | unit_price_usd: 185.00 | stock_qty: 50 | lead_time_days: 14 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: Per meter\npart_number: ELEC-001 | description: Main Distribution Panel 24V | category: Electrical | unit_price_usd: 1100.00 | stock_qty: 3 | lead_t",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 14
+      }
+    },
+    {
+      "chunk_id": "1f85d1d5c0a8",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "nel 24V | category: Electrical | unit_price_usd: 1100.00 | stock_qty: 3 | lead_time_days: 14 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: Marine grade IP65\npart_number: ELEC-002 | description: Battery Bank 200Ah AGM | category: Electrical | unit_price_usd: 580.00 | stock_qty: 8 | lead_time_days: 7 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: 12V deep c",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 15
+      }
+    },
+    {
+      "chunk_id": "f91794f1d5c5",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "7 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: 12V deep cycle\npart_number: ELEC-003 | description: Bilge Pump 2000GPH | category: Electrical | unit_price_usd: 165.00 | stock_qty: 15 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: 12V/24V\npart_number: ELEC-004 | description: LED Navigation Light Set | category: Electrical | unit_price_u",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 16
+      }
+    },
+    {
+      "chunk_id": "5cb2a9f6bfe2",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "04 | description: LED Navigation Light Set | category: Electrical | unit_price_usd: 290.00 | stock_qty: 12 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: COLREGS compliant\npart_number: FILT-001 | description: Fuel Oil Filter Element Fine | category: Filters | unit_price_usd: 45.00 | stock_qty: 100 | lead_time_days: 3 | supplier: Pacific Marine Supplies | oe",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 17
+      }
+    },
+    {
+      "chunk_id": "d3421beb7a0c",
+      "source_doc": "parts_catalogue",
+      "source_file": "demo_data\\ship_spares\\parts_catalogue.csv",
+      "text": "00 | stock_qty: 100 | lead_time_days: 3 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: 10 micron\npart_number: FILT-002 | description: Lube Oil Filter Cartridge | category: Filters | unit_price_usd: 38.00 | stock_qty: 80 | lead_time_days: 3 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: Various engines\npart_number: FILT-003 | description: Sea Water Strainer Basket | category: Filters | unit_price_usd: 125.00 | stock_qty: 25 | lead_time_days: 5 | supplier: Pacific Marine Supplies | oem_part: No | compatibility: 50mm connection",
+      "metadata": {
+        "doc_type": "csv",
+        "chunk_index": 18
+      }
+    },
+    {
+      "chunk_id": "e092465f17be",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "Pacific Marine Supplies Pte Ltd \u2014 Product & Service Catalogue\nCompany Reg: 200312456K | Singapore | ISO 9001:2015 Certified",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 0
+      }
+    },
+    {
+      "chunk_id": "723222774dc6",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "Product & Service Catalogue Company Reg: 200312456K | Singapore | ISO 9001:2015 Certified\n\nABOUT US\nPacific Marine Supplies Pte Ltd was established in 2003 and is headquartered in Singapore.\nWe supply marine spare parts and equipment to commercial shipping companies, offshore operators, and shipyards across the Asia-Pacific region.\nWe are ISO 9001:2015 certified for quality management.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 1
+      }
+    },
+    {
+      "chunk_id": "b1e58f37e845",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "shipyards across the Asia-Pacific region. We are ISO 9001:2015 certified for quality management.\n\nPRODUCT CATEGORIES\n1. Engine Parts \u2014 fuel injectors, piston rings, turbocharger components, cylinder liners, bearings\n2. Navigation Equipment \u2014 GPS antennas, radar systems, AIS transponders, chart plotters\n3. Safety Equipment \u2014 immersion suits, EPIRBs, fire hoses, CO2 extinguishers, lifebuoys\n4. Deck Machinery \u2014 windlass motors, mooring winch parts, anchor chain\n5. Electrical \u2014 distribution panels, battery banks, bilge pumps, navigation lights\n6. Filters \u2014 fuel, lube oil, sea water strainers",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 2
+      }
+    },
+    {
+      "chunk_id": "b0115e904009",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "bilge pumps, navigation lights 6. Filters \u2014 fuel, lube oil, sea water strainers\n\nORDERING\nMinimum order value: USD 500 per order.\nOrders can be placed via our online portal (orders.pacificmarine.sg), by email (orders@pacificmarine.sg), or by phone (+65-6123-4567).",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 3
+      }
+    },
+    {
+      "chunk_id": "71b9735766dc",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "placed via our online portal (orders.pacificmarine.sg), by email (orders@pacificmarine.sg), or by phone (+65-6123-4567).\n\nDELIVERY TERMS\nStandard delivery (Singapore): 7\u201310 business days.\nStandard delivery (International): 14\u201321 business days.\nExpress delivery: 2\u20133 business days at a 150% surcharge on standard shipping rates.\nAll orders are shipped DDP (Delivered Duty Paid) within Singapore; DAP (Delivered At Place) for international.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 4
+      }
+    },
+    {
+      "chunk_id": "b8da8046d549",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "shipped DDP (Delivered Duty Paid) within Singapore; DAP (Delivered At Place) for international.\n\nWARRANTY\nAll parts carry a 12-month warranty against manufacturing defects.\nOEM (Original Equipment Manufacturer) parts carry a 24-month warranty.\nWarranty claims must be submitted within the warranty period with the original invoice and a failure report.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 5
+      }
+    },
+    {
+      "chunk_id": "9f105e7fa2aa",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "submitted within the warranty period with the original invoice and a failure report.\n\nRETURNS & EXCHANGES\nParts may be returned within 30 days of delivery in original, unopened packaging.\nA 15% restocking fee applies to all returns.\nDefective parts covered under warranty are replaced at no charge.",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 6
+      }
+    },
+    {
+      "chunk_id": "1aba03fe9338",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "to all returns. Defective parts covered under warranty are replaced at no charge.\n\nPAYMENT TERMS\nApproved accounts: Net 30 days from invoice date.\nNew customers: 100% prepayment required for the first three orders.\nAccepted payment: wire transfer, credit card (Visa/Mastercard, 2% surcharge).",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 7
+      }
+    },
+    {
+      "chunk_id": "006fc1421619",
+      "source_doc": "supplier_catalogue",
+      "source_file": "demo_data\\ship_spares\\supplier_catalogue.txt",
+      "text": "the first three orders. Accepted payment: wire transfer, credit card (Visa/Mastercard, 2% surcharge).\n\nTECHNICAL SUPPORT\nPhone: +65-6123-4567 (Monday\u2013Friday, 8:00 AM \u2013 6:00 PM SGT)\nEmail: support@pacificmarine.sg\nEmergency hotline: +65-9999-8888 (available 24 hours a day, 7 days a week)",
+      "metadata": {
+        "doc_type": "txt",
+        "chunk_index": 8
+      }
+    }
+  ]
+}

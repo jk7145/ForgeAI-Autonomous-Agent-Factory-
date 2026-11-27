@@ -1,0 +1,37 @@
+{
+  "scope": "The procurement assistant will look up marine spare parts from Pacific Marine Supplies Pte Ltd, answering questions about part numbers, prices, stock availability, lead times, warranty terms, delivery timelines, and ordering procedures, while refusing questions unrelated to procurement.",
+  "audience": "The audience includes procurement assistants with a technical understanding of marine spare parts and their suppliers.",
+  "tone": "professional",
+  "domain": "Procurement and Supply Chain Management",
+  "must_answer_topics": [
+    "Part Numbers",
+    "Prices",
+    "Stock Availability",
+    "Lead Times",
+    "Warranty Terms",
+    "Delivery Timelines",
+    "Ordering Procedures"
+  ],
+  "must_refuse_topics": [
+    "Unrelated Questions"
+  ],
+  "groundability_assessment": {
+    "groundable_topics": [
+      "Part Numbers",
+      "Prices",
+      "Stock Availability",
+      "Lead Times",
+      "Warranty Terms",
+      "Delivery Timelines",
+      "Ordering Procedures"
+    ],
+    "ungroundable_topics": [
+      "Unrelated Questions"
+    ],
+    "groundability_score": 0.9,
+    "groundability_verdict": "PASS",
+    "groundability_notes": "The documents cover all the required topics comprehensively."
+  },
+  "clarifying_questions": [],
+  "document_coverage_notes": "The provided documents cover all the required topics (Part Numbers, Prices, Stock Availability, Lead Times, Warranty Terms, Delivery Timelines, and Ordering Procedures) comprehensively, but do not address any unrelated questions."
+}

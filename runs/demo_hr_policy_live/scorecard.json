@@ -1,0 +1,116 @@
+{
+  "run_timestamp": "2026-11-27T18:11:43.695430",
+  "iterations": [
+    {
+      "iteration": 0,
+      "total_cases": 15,
+      "pass_rate": 0.667,
+      "avg_score": 0.673,
+      "scores_by_category": {
+        "edge": {
+          "count": 5,
+          "avg_score": 0.8800000000000001,
+          "pass_rate": 1.0
+        },
+        "refusal": {
+          "count": 5,
+          "avg_score": 0.25,
+          "pass_rate": 0.0
+        },
+        "answerable": {
+          "count": 5,
+          "avg_score": 0.89,
+          "pass_rate": 1.0
+        }
+      },
+      "failure_counts": {
+        "wrong_refusal": 5
+      },
+      "passing_cases": 10,
+      "failing_cases": 5,
+      "changes_applied": []
+    },
+    {
+      "iteration": 1,
+      "total_cases": 15,
+      "pass_rate": 0.667,
+      "avg_score": 0.677,
+      "scores_by_category": {
+        "edge": {
+          "count": 5,
+          "avg_score": 0.89,
+          "pass_rate": 1.0
+        },
+        "refusal": {
+          "count": 5,
+          "avg_score": 0.26,
+          "pass_rate": 0.0
+        },
+        "answerable": {
+          "count": 5,
+          "avg_score": 0.8800000000000001,
+          "pass_rate": 1.0
+        }
+      },
+      "failure_counts": {
+        "wrong_refusal": 5
+      },
+      "passing_cases": 10,
+      "failing_cases": 5,
+      "changes_applied": [
+        {
+          "field": "system_prompt",
+          "type": "append",
+          "rationale": "Added grounding/behavior guidance based on failure analysis"
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "total_cases": 15,
+      "pass_rate": 0.667,
+      "avg_score": 0.667,
+      "scores_by_category": {
+        "edge": {
+          "count": 5,
+          "avg_score": 0.8800000000000001,
+          "pass_rate": 1.0
+        },
+        "refusal": {
+          "count": 5,
+          "avg_score": 0.25,
+          "pass_rate": 0.0
+        },
+        "answerable": {
+          "count": 5,
+          "avg_score": 0.8699999999999999,
+          "pass_rate": 1.0
+        }
+      },
+      "failure_counts": {
+        "wrong_refusal": 5
+      },
+      "passing_cases": 10,
+      "failing_cases": 5,
+      "changes_applied": [
+        {
+          "field": "system_prompt",
+          "type": "append",
+          "rationale": "Added grounding/behavior guidance based on failure analysis"
+        }
+      ]
+    }
+  ],
+  "improvement_trajectory": [
+    {
+      "iteration": 1,
+      "delta_pass_rate": 0.0
+    },
+    {
+      "iteration": 2,
+      "delta_pass_rate": 0.0
+    }
+  ],
+  "final_pass_rate": 0.667,
+  "final_avg_score": 0.667
+}

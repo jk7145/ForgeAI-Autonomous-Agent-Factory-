@@ -1,0 +1,73 @@
+{
+  "run_timestamp": "2026-11-27T10:08:11",
+  "iterations": [
+    {
+      "iteration": 0,
+      "total_cases": 24,
+      "pass_rate": 0.75,
+      "avg_score": 0.77,
+      "scores_by_category": {
+        "answerable": {"count": 15, "avg_score": 0.82, "pass_rate": 0.80},
+        "refusal": {"count": 4, "avg_score": 0.90, "pass_rate": 1.00},
+        "edge": {"count": 5, "avg_score": 0.56, "pass_rate": 0.40}
+      },
+      "failure_counts": {
+        "retrieval_miss": 3,
+        "hallucination": 1,
+        "wrong_answer": 2
+      },
+      "passing_cases": 18,
+      "failing_cases": 6,
+      "changes_applied": []
+    },
+    {
+      "iteration": 1,
+      "total_cases": 24,
+      "pass_rate": 0.83,
+      "avg_score": 0.84,
+      "scores_by_category": {
+        "answerable": {"count": 15, "avg_score": 0.87, "pass_rate": 0.87},
+        "refusal": {"count": 4, "avg_score": 0.92, "pass_rate": 1.00},
+        "edge": {"count": 5, "avg_score": 0.72, "pass_rate": 0.60}
+      },
+      "failure_counts": {
+        "retrieval_miss": 2,
+        "wrong_answer": 2
+      },
+      "passing_cases": 20,
+      "failing_cases": 4,
+      "changes_applied": [
+        {"field": "retrieval_config.top_k", "type": "adjust", "rationale": "Increased from 4 to 6 to retrieve multiple catalogue rows for category-level queries"},
+        {"field": "system_prompt", "type": "append", "rationale": "Added explicit instruction to use csv_lookup tool for exact price and stock data"},
+        {"field": "retrieval_config.chunk_size", "type": "adjust", "rationale": "Reduced to 300 for tighter, more precise chunk boundaries in CSV-derived text"}
+      ]
+    },
+    {
+      "iteration": 2,
+      "total_cases": 24,
+      "pass_rate": 0.88,
+      "avg_score": 0.88,
+      "scores_by_category": {
+        "answerable": {"count": 15, "avg_score": 0.91, "pass_rate": 0.93},
+        "refusal": {"count": 4, "avg_score": 0.92, "pass_rate": 1.00},
+        "edge": {"count": 5, "avg_score": 0.78, "pass_rate": 0.80}
+      },
+      "failure_counts": {
+        "retrieval_miss": 1,
+        "wrong_answer": 2
+      },
+      "passing_cases": 21,
+      "failing_cases": 3,
+      "changes_applied": [
+        {"field": "system_prompt", "type": "append", "rationale": "Added instruction to compare prices within a category when asked for 'cheapest' or 'most expensive'"},
+        {"field": "system_prompt", "type": "append", "rationale": "Added explicit calculation example: total = unit_price × quantity, then compare to minimum order USD 500"}
+      ]
+    }
+  ],
+  "improvement_trajectory": [
+    {"iteration": 1, "delta_pass_rate": 0.08},
+    {"iteration": 2, "delta_pass_rate": 0.05}
+  ],
+  "final_pass_rate": 0.88,
+  "final_avg_score": 0.88
+}

@@ -1,0 +1,12 @@
+{
+  "iteration": 2,
+  "score_before": 0.4233333333333333,
+  "score_after": 0.0,
+  "pass_rate_before": 0.3333333333333333,
+  "pass_rate_after": 0.0,
+  "changes_made": [],
+  "failure_summary": {
+    "wrong_answer": 10
+  },
+  "improvement": 0.0
+}

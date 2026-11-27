@@ -1,0 +1,26 @@
+{
+  "iteration": 2,
+  "score_before": 0.6266666666666667,
+  "score_after": 0.0,
+  "pass_rate_before": 0.6,
+  "pass_rate_after": 0.0,
+  "changes_made": [
+    {
+      "field": "system_prompt",
+      "change_type": "append",
+      "rationale": "Added grounding/behavior guidance based on failure analysis",
+      "addresses_cases": [
+        "tc_002",
+        "tc_003",
+        "tc_005",
+        "tc_008",
+        "tc_011"
+      ]
+    }
+  ],
+  "failure_summary": {
+    "wrong_refusal": 5,
+    "hallucination": 1
+  },
+  "improvement": 0.0
+}

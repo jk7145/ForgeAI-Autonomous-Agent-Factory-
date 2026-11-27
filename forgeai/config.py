@@ -30,7 +30,7 @@ class Config:
         default_factory=lambda: os.getenv("OPENAI_API_KEY", "ollama")
     )
     model_name: str = field(
-        default_factory=lambda: os.getenv("MODEL_NAME", "qwen2.5:7b")
+        default_factory=lambda: os.getenv("MODEL_NAME", "qwen2.5:3b")
     )
 
     # Embeddings

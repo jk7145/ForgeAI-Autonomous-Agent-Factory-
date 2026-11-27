@@ -49,7 +49,7 @@ with st.sidebar:
     st.header("⚙️ LLM Configuration")
     base_url = st.text_input("API Base URL", value=os.getenv("OPENAI_BASE_URL", "http://localhost:11434/v1"))
     api_key = st.text_input("API Key", value=os.getenv("OPENAI_API_KEY", "ollama"), type="password")
-    model_name = st.text_input("Model Name", value=os.getenv("MODEL_NAME", "qwen2.5:7b"))
+    model_name = st.text_input("Model Name", value=os.getenv("MODEL_NAME", "qwen2.5:3b"))
     max_iter = st.slider("Max Optimization Iterations", 1, 3, 2)
     unattended = st.checkbox("Unattended mode (skip clarifying questions)", value=True)
 
@@ -61,7 +61,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.markdown("**Quick Setup:**")
-    st.code("ollama pull qwen2.5:7b\nollama serve", language="bash")
+    st.code("ollama pull qwen2.5:3b\nollama serve", language="bash")
 
 
 # ─── Tabs ─────────────────────────────────────────────────────────────────────
@@ -278,12 +278,15 @@ with tab_chat:
         if st.button("Load Agent"):
             if def_file and docs_folder_chat and Path(def_file).exists():
                 try:
-                    os.environ["OPENAI_BASE_URL"] = base_url
-                    os.environ["OPENAI_API_KEY"] = api_key
-                    os.environ["MODEL_NAME"] = model_name
                     from forgeai.runtime.agent_runner import AgentRunner
                     from forgeai.llm import LLMClient
-                    llm = LLMClient()
+                    from forgeai.config import Config, BudgetTracker
+                    # Build config from sidebar values, not from stale singleton
+                    _chat_cfg = Config()
+                    _chat_cfg.openai_base_url = base_url
+                    _chat_cfg.openai_api_key = api_key
+                    _chat_cfg.model_name = model_name
+                    llm = LLMClient(_chat_cfg, BudgetTracker(_chat_cfg))
                     st.session_state.chat_runner = AgentRunner.from_definition_file(def_file, docs_folder_chat, llm)
                     st.session_state.chat_history = []
                     st.success(f"✓ Loaded: {st.session_state.chat_runner.agent_def.agent_name}")

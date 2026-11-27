@@ -26,7 +26,7 @@ from typing import Optional
 from pydantic import BaseModel, Field
 from rich.console import Console
 from rich.panel import Panel
-from rich.progress import track
+from rich.progress import Progress
 from rich.table import Table
 
 from ..ingestion import Document
@@ -116,12 +116,13 @@ def run_judge(
     prompt_template = load_prompt("judge.txt")
 
     scores: list[CaseScore] = []
-    
-    console.print(f"[blue]→ Evaluating {len(eval_set.cases)} test cases...[/blue]")
+    total = len(eval_set.cases)
+    console.print(f"[blue]→ Evaluating {total} test cases...[/blue]")
 
-    for case in track(eval_set.cases, description="Judging..."):
+    for i, case in enumerate(eval_set.cases, 1):
         score = _judge_case(case, runner, llm, prompt_template)
         scores.append(score)
+        console.print(f"[dim]  [{i}/{total}] {case.case_id} → score={score.overall_score:.2f} ({score.failure_category})[/dim]")
 
     report = _build_report(agent_def.agent_name, iteration, scores)
 

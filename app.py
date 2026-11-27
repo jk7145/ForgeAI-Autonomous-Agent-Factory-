@@ -47,21 +47,43 @@ st.markdown(
 
 with st.sidebar:
     st.header("⚙️ LLM Configuration")
-    base_url = st.text_input("API Base URL", value=os.getenv("OPENAI_BASE_URL", "http://localhost:11434/v1"))
-    api_key = st.text_input("API Key", value=os.getenv("OPENAI_API_KEY", "ollama"), type="password")
-    model_name = st.text_input("Model Name", value=os.getenv("MODEL_NAME", "qwen2.5:3b"))
-    max_iter = st.slider("Max Optimization Iterations", 1, 3, 2)
+
+    # Read from environment — on Render these come from the dashboard env vars
+    _default_url   = os.getenv("OPENAI_BASE_URL", "http://localhost:11434/v1")
+    _default_key   = os.getenv("OPENAI_API_KEY",  "ollama")
+    _default_model = os.getenv("MODEL_NAME",       "qwen2.5:3b")
+
+    base_url   = st.text_input("API Base URL",  value=_default_url)
+    api_key    = st.text_input("API Key",        value=_default_key,   type="password")
+    model_name = st.text_input("Model Name",     value=_default_model)
+    max_iter   = st.slider("Max Optimization Iterations", 1, 3, 2)
     unattended = st.checkbox("Unattended mode (skip clarifying questions)", value=True)
 
     if st.button("💾 Save Config"):
         os.environ["OPENAI_BASE_URL"] = base_url
-        os.environ["OPENAI_API_KEY"] = api_key
-        os.environ["MODEL_NAME"] = model_name
+        os.environ["OPENAI_API_KEY"]  = api_key
+        os.environ["MODEL_NAME"]      = model_name
         st.success("Config saved!")
 
+    # Show active values so you can see what Render injected
+    with st.expander("Active environment values"):
+        st.code(
+            f"OPENAI_BASE_URL = {os.getenv('OPENAI_BASE_URL', '(not set)')}\n"
+            f"MODEL_NAME      = {os.getenv('MODEL_NAME',       '(not set)')}\n"
+            f"OPENAI_API_KEY  = {'(set)' if os.getenv('OPENAI_API_KEY') else '(not set)'}",
+            language="text",
+        )
+
     st.markdown("---")
-    st.markdown("**Quick Setup:**")
+    st.markdown("**Local Ollama:**")
     st.code("ollama pull qwen2.5:3b\nollama serve", language="bash")
+    st.markdown("**Groq (free, cloud):**")
+    st.code(
+        "OPENAI_BASE_URL = https://api.groq.com/openai/v1\n"
+        "MODEL_NAME      = llama-3.1-8b-instant\n"
+        "OPENAI_API_KEY  = your_groq_key",
+        language="text",
+    )
 
 
 # ─── Tabs ─────────────────────────────────────────────────────────────────────

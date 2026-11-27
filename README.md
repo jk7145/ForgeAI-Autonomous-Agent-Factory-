@@ -205,3 +205,5 @@ This runs on `qwen2.5:3b` by default. Some honest limitations:
 - Eval generation sometimes produces fewer than 20 cases — the 3B model hits token limits. I added a fallback that generates rule-based cases from the requirements document if the LLM run comes up short.
 - The optimizer LLM call sometimes returns a list instead of the expected wrapper object. I added extraction logic that handles this gracefully and falls back to rule-based patches.
 - Scores vary between runs because the judge is also a small model. The architecture is correct — you'd just get more stable numbers with a larger model.
+#   F o r g e A I - A u t o n o m o u s - A g e n t - F a c t o r y -  
+ 

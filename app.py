@@ -80,7 +80,7 @@ with st.sidebar:
     st.markdown("**Groq (free, cloud):**")
     st.code(
         "OPENAI_BASE_URL = https://api.groq.com/openai/v1\n"
-        "MODEL_NAME      = llama-3.1-8b-instant\n"
+        "MODEL_NAME      = openai/gpt-oss-20b\n"
         "OPENAI_API_KEY  = your_groq_key",
         language="text",
     )
